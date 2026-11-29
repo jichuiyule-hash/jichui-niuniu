@@ -2,11 +2,27 @@
 <html lang="zh-TW">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>雞槌娛樂 - 6人搶莊妞妞與房卡俱樂部</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#0E4B39" />
+  <title>雞槌娛樂 — 澳門御璽 VIP 搶莊妞妞</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap');
+
+    :root {
+      --marble-bg: #F6F3EC;
+      --ivory: #FCFBF7;
+      --slate-warm: #E7E2D8;
+      --charcoal: #1E1C1A;
+      --walnut: #2B1810;
+      --emerald-felt: #0E4B39;
+      --burgundy: #7A1C24;
+      --gold: #C5A059;
+      --gold-light: #E2C27D;
+      --gold-dark: #8E6D32;
+    }
 
     * {
       box-sizing: border-box;
@@ -21,723 +37,751 @@
       margin: 0;
       padding: 0;
       overflow: hidden;
-      font-family: 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
       font-variant-numeric: tabular-nums;
-      background-color: #163a5f;
-      color: #2b2218;
+      background-color: #161311;
+      color: var(--charcoal);
     }
 
-    /* =====================================================================
-       明亮商業級手遊背景與材質
-       ===================================================================== */
-    /* 1. 總大廳與登入頁：明亮藍天海灣黃昏都市 */
-    .bg-bay-sky {
-      background: linear-gradient(180deg, #2768b3 0%, #4b94dc 48%, #8bc0e8 74%, #f4c17a 100%);
+    .font-serif-lux {
+      font-family: 'Noto Serif TC', Georgia, serif;
     }
 
-    /* 2. 俱樂部大廳：清亮飽和翡翠綠賭場大廳 + 柔和菱格織紋 */
-    .bg-emerald-hall {
-      background-color: #1d7559;
+    /* =========================================================================
+       MACAU GRAND VIP SALON SURFACES & MATERIALS
+       ========================================================================= */
+    .bg-marble-foyer {
+      background-color: #F6F3EC;
       background-image:
-        radial-gradient(ellipse at 50% 0%, rgba(167, 243, 208, 0.28) 0%, transparent 62%),
-        linear-gradient(135deg, rgba(255,255,255,0.04) 25%, transparent 25%),
-        linear-gradient(225deg, rgba(255,255,255,0.04) 25%, transparent 25%),
-        linear-gradient(45deg, rgba(0,0,0,0.04) 25%, transparent 25%),
-        linear-gradient(315deg, rgba(0,0,0,0.04) 25%, transparent 25%),
-        linear-gradient(180deg, #298c6c 0%, #1a6b52 100%);
-      background-size: 100% 100%, 28px 28px, 28px 28px, 28px 28px, 28px 28px, 100% 100%;
+        radial-gradient(ellipse at 50% 0%, rgba(226, 194, 125, 0.22) 0%, transparent 60%),
+        radial-gradient(circle at 15% 85%, rgba(197, 160, 89, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 85% 85%, rgba(122, 28, 36, 0.08) 0%, transparent 45%),
+        linear-gradient(135deg, rgba(255,255,255,0.65) 0%, rgba(231,226,216,0.55) 100%);
     }
 
-    /* 3. 金屬銀藍頂部欄 */
-    .bar-silver-blue {
-      background: linear-gradient(180deg, #4b79ad 0%, #2d5584 52%, #1f3e64 100%);
-      border-bottom: 2px solid #8ab8e6;
-      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+    .bg-club-salon {
+      background-color: #EFECE4;
+      background-image:
+        radial-gradient(ellipse at 50% 0%, rgba(14, 75, 57, 0.08) 0%, transparent 55%),
+        linear-gradient(180deg, #F6F3EC 0%, #E7E2D8 100%);
     }
 
-    /* 4. 象牙金鉚釘遊戲卡片 */
-    .ivory-game-card {
-      position: relative;
-      background: linear-gradient(180deg, #fffdf5 0%, #f7ecd2 65%, #ead5a7 100%);
-      border: 3px solid #d49b35;
+    .lux-header {
+      background: linear-gradient(180deg, #FCFBF7 0%, #F1ECE1 100%);
+      border-bottom: 1px solid rgba(197, 160, 89, 0.55);
+      box-shadow: 0 2px 12px rgba(30, 28, 26, 0.07);
+    }
+
+    .lux-footer {
+      background: linear-gradient(180deg, #F3EFE6 0%, #E7E2D8 100%);
+      border-top: 1px solid rgba(197, 160, 89, 0.55);
+      box-shadow: 0 -2px 12px rgba(30, 28, 26, 0.06);
+    }
+
+    .lux-card {
+      background: linear-gradient(165deg, #FCFBF7 0%, #F3EFE5 100%);
+      border: 1px solid rgba(197, 160, 89, 0.65);
       box-shadow:
-        0 8px 0 #8f6116,
-        0 14px 24px rgba(15, 35, 65, 0.42),
-        inset 0 2px 0 rgba(255, 255, 255, 0.95);
-      transition: transform 0.12s ease, box-shadow 0.12s ease;
+        0 10px 28px rgba(30, 28, 26, 0.09),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.2s ease;
     }
-    .ivory-game-card:hover {
+    .lux-card:hover {
       transform: translateY(-4px);
-      box-shadow: 0 12px 0 #8f6116, 0 18px 28px rgba(15, 35, 65, 0.48), inset 0 2px 0 #ffffff;
+      border-color: var(--gold);
+      box-shadow: 0 16px 34px rgba(30, 28, 26, 0.14), inset 0 1px 0 #ffffff;
     }
-    .ivory-game-card:active {
-      transform: translateY(2px);
-      box-shadow: 0 4px 0 #8f6116, 0 6px 12px rgba(15, 35, 65, 0.35);
+    .lux-card:active {
+      transform: translateY(0px);
     }
-    .rivet {
+
+    .lux-room-card {
+      background: linear-gradient(180deg, #FCFBF7 0%, #F6F3EC 100%);
+      border: 1px solid rgba(197, 160, 89, 0.55);
+      box-shadow: 0 4px 14px rgba(30, 28, 26, 0.06);
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .lux-room-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--emerald-felt);
+      box-shadow: 0 8px 20px rgba(14, 75, 57, 0.12);
+    }
+
+    .lux-modal {
+      background: linear-gradient(180deg, #FCFBF7 0%, #F6F3EC 100%);
+      border: 1.5px solid var(--gold);
+      box-shadow: 0 24px 60px rgba(15, 12, 10, 0.45), inset 0 1px 0 #ffffff;
+      color: var(--charcoal);
+    }
+
+    /* Refined Commercial Buttons */
+    .btn-lux {
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      transition: transform 0.12s cubic-bezier(0.22, 1, 0.36, 1), filter 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn-lux:hover { filter: brightness(1.05); }
+    .btn-lux:active { transform: scale(0.97); }
+
+    .btn-gold-vip {
+      background: linear-gradient(180deg, #E2C27D 0%, #C5A059 55%, #A6813B 100%);
+      color: #24190A;
+      border: 1px solid #F0D9A3;
+      box-shadow: 0 3px 10px rgba(166, 129, 59, 0.35), inset 0 1px 0 rgba(255,255,255,0.65);
+    }
+    .btn-emerald-vip {
+      background: linear-gradient(180deg, #16654E 0%, #0E4B39 60%, #0A382A 100%);
+      color: #FCFBF7;
+      border: 1px solid rgba(226, 194, 125, 0.6);
+      box-shadow: 0 3px 10px rgba(14, 75, 57, 0.32), inset 0 1px 0 rgba(255,255,255,0.18);
+    }
+    .btn-burgundy-vip {
+      background: linear-gradient(180deg, #962630 0%, #7A1C24 60%, #5B1218 100%);
+      color: #FCFBF7;
+      border: 1px solid rgba(226, 194, 125, 0.55);
+      box-shadow: 0 3px 10px rgba(122, 28, 36, 0.35), inset 0 1px 0 rgba(255,255,255,0.18);
+    }
+    .btn-ivory-vip {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F1ECE1 100%);
+      color: #1E1C1A;
+      border: 1px solid rgba(197, 160, 89, 0.6);
+      box-shadow: 0 2px 6px rgba(30, 28, 26, 0.08);
+    }
+    .btn-charcoal-vip {
+      background: linear-gradient(180deg, #37332F 0%, #23201E 100%);
+      color: #F6F3EC;
+      border: 1px solid rgba(197, 160, 89, 0.45);
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    /* =========================================================================
+       VIP TABLE: WALNUT WOOD, STITCHED LEATHER RAIL & MACAU EMERALD FELT
+       ========================================================================= */
+    .vip-room-backdrop {
+      background:
+        radial-gradient(circle at 50% 48%, #26201C 0%, #171311 70%, #0E0C0A 100%);
+    }
+
+    .vip-table-rail {
+      background: linear-gradient(160deg, #43261A 0%, #2B1810 48%, #1C0F0A 100%);
+      border: 2px solid #C5A059;
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.72),
+        inset 0 2px 4px rgba(226, 194, 125, 0.38),
+        inset 0 -8px 18px rgba(0, 0, 0, 0.75);
+      position: relative;
+    }
+    .vip-table-rail::after {
+      content: '';
       position: absolute;
-      width: 9px;
-      height: 9px;
-      border-radius: 9999px;
-      background: radial-gradient(circle at 30% 30%, #fffbeb 0%, #eab308 55%, #854d0e 100%);
-      box-shadow: 0 1px 2px rgba(0,0,0,0.45);
+      inset: 6px;
+      border-radius: inherit;
+      border: 1px dashed rgba(226, 194, 125, 0.25);
       pointer-events: none;
     }
 
-    /* 5. 經典亮綠圓角房間卡片 */
-    .room-card-green {
-      background: linear-gradient(180deg, #5cb07c 0%, #3a9460 55%, #2b7d50 100%);
-      border: 2px solid #9ee3b4;
+    .vip-emerald-felt {
+      background:
+        radial-gradient(ellipse at 50% 45%, #16664E 0%, #0E4B39 55%, #083326 100%);
       box-shadow:
-        0 4px 0 #185233,
-        0 8px 16px rgba(0, 0, 0, 0.28),
-        inset 0 1px 0 rgba(255, 255, 255, 0.55);
-      transition: transform 0.1s ease;
-    }
-    .room-card-green:hover { transform: translateY(-2px); filter: brightness(1.04); }
-    .room-card-green:active { transform: translateY(2px); box-shadow: 0 1px 0 #185233; }
-
-    /* 6. 溫潤米白羊皮紙彈窗 */
-    .parchment-modal {
-      background: linear-gradient(180deg, #faf5e8 0%, #f5efe0 100%);
-      border: 4px solid #2e5945;
-      box-shadow:
-        0 14px 36px rgba(0, 0, 0, 0.5),
-        inset 0 0 0 2px #d8caa8;
-      color: #2b2218;
-    }
-    .parchment-header {
-      background: linear-gradient(180deg, #3c755a 0%, #2a5641 100%);
-      border-bottom: 3px solid #1d3f2f;
-      color: #fffbeb;
-      text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+        inset 0 0 60px rgba(0, 0, 0, 0.58),
+        0 0 0 1.5px rgba(197, 160, 89, 0.65);
     }
 
-    /* 7. 立體光澤商業手遊按鈕 */
-    .btn-3d {
+    /* =========================================================================
+       60FPS GPU 3D CARD ENGINE & CENTER DECK STACK
+       ========================================================================= */
+    /* Center Deck Stack (中央牌疊) */
+    .deck-stack {
       position: relative;
-      font-weight: 900;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65);
-      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
-      transition: transform 0.08s ease, filter 0.1s ease;
-    }
-    .btn-3d:hover { filter: brightness(1.05); }
-    .btn-3d:active { transform: translateY(2px); }
-
-    .btn-sky {
-      background: linear-gradient(180deg, #5cc8ff 0%, #2496e8 55%, #1676c4 100%);
-      color: #ffffff;
-      border: 1.5px solid #9ee0ff;
-      box-shadow: 0 3px 0 #0d4e85, inset 0 1px 0 rgba(255,255,255,0.75);
-    }
-    .btn-sky:active { box-shadow: 0 1px 0 #0d4e85; }
-
-    .btn-gold {
-      background: linear-gradient(180deg, #ffe270 0%, #f5b423 55%, #d68910 100%);
-      color: #4a2600;
-      text-shadow: 0 1px 0 rgba(255, 255, 255, 0.65);
-      border: 1.5px solid #fff2a6;
-      box-shadow: 0 3px 0 #945905, inset 0 1px 0 rgba(255,255,255,0.85);
-    }
-    .btn-gold:active { box-shadow: 0 1px 0 #945905; }
-
-    .btn-emerald {
-      background: linear-gradient(180deg, #5cd68d 0%, #26a65b 55%, #198245 100%);
-      color: #ffffff;
-      border: 1.5px solid #a3f0c0;
-      box-shadow: 0 3px 0 #0f542c, inset 0 1px 0 rgba(255,255,255,0.7);
-    }
-    .btn-emerald:active { box-shadow: 0 1px 0 #0f542c; }
-
-    .btn-orange {
-      background: linear-gradient(180deg, #ffb04f 0%, #f27c1e 55%, #d15b08 100%);
-      color: #ffffff;
-      border: 1.5px solid #ffd699;
-      box-shadow: 0 3px 0 #8a3a02, inset 0 1px 0 rgba(255,255,255,0.7);
-    }
-    .btn-orange:active { box-shadow: 0 1px 0 #8a3a02; }
-
-    .btn-red {
-      background: linear-gradient(180deg, #ff7070 0%, #e03838 55%, #b81d1d 100%);
-      color: #ffffff;
-      border: 1.5px solid #ffb3b3;
-      box-shadow: 0 3px 0 #780f0f, inset 0 1px 0 rgba(255,255,255,0.65);
-    }
-    .btn-red:active { box-shadow: 0 1px 0 #780f0f; }
-
-    .btn-slate {
-      background: linear-gradient(180deg, #94a3b8 0%, #64748b 55%, #475569 100%);
-      color: #ffffff;
-      border: 1.5px solid #cbd5e1;
-      box-shadow: 0 3px 0 #334155, inset 0 1px 0 rgba(255,255,255,0.6);
-    }
-    .btn-slate:active { box-shadow: 0 1px 0 #334155; }
-
-    /* 右上角經典亮綠白邊圓形關閉鈕 */
-    .btn-close-green {
-      width: 32px;
-      height: 32px;
-      border-radius: 9999px;
-      background: linear-gradient(180deg, #62db83 0%, #27a34b 100%);
-      border: 2.5px solid #ffffff;
-      color: #ffffff;
-      font-weight: 900;
-      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.35);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: transform 0.1s ease;
-    }
-    .btn-close-green:active { transform: scale(0.92); }
-
-    /* =====================================================================
-       6 人實戰牌桌：溫潤紅木桌緣 + 亮翠綠絨布 + 紅金菱格牌背
-       ===================================================================== */
-    .table-room-bg {
-      background: radial-gradient(circle at 50% 45%, #245c44 0%, #153b2c 65%, #0e281e 100%);
-    }
-    .table-mahogany-rim {
-      background: linear-gradient(155deg, #9c5227 0%, #6e3313 48%, #471e09 100%);
-      border: 3px solid #f0c975;
+      width: 44px;
+      height: 62px;
+      border-radius: 6px;
       box-shadow:
-        0 14px 36px rgba(0, 0, 0, 0.55),
-        inset 0 2px 6px rgba(255, 224, 150, 0.55),
-        inset 0 -4px 10px rgba(0, 0, 0, 0.55);
-    }
-    .table-felt-bright {
-      background: radial-gradient(ellipse at 50% 48%, #1e8755 0%, #166e44 58%, #0f5735 100%);
-      box-shadow:
-        inset 0 0 42px rgba(0, 0, 0, 0.45),
-        0 0 0 2.5px #e6be6a;
+        0 1px 0 #d8cfc0,
+        0 2px 0 #b8ae9e,
+        0 3px 0 #d8cfc0,
+        0 4px 0 #b8ae9e,
+        0 5px 0 #d8cfc0,
+        0 6px 0 #9c9282,
+        0 10px 20px rgba(0, 0, 0, 0.55);
+      transition: opacity 0.25s ease, transform 0.25s ease;
     }
 
-    /* 經典紅金菱格撲克牌背 */
-    .card-back-classic {
-      background-color: #a61c1c;
+    /* Luxury Burgundy & Gold Filigree Card Back */
+    .lux-card-back {
+      background-color: #6B151D;
       background-image:
-        repeating-linear-gradient(45deg, rgba(245, 208, 108, 0.45) 0, rgba(245, 208, 108, 0.45) 1.5px, transparent 1.5px, transparent 8px),
-        repeating-linear-gradient(-45deg, rgba(245, 208, 108, 0.45) 0, rgba(245, 208, 108, 0.45) 1.5px, transparent 1.5px, transparent 8px);
-      border: 2px solid #ffffff;
-      box-shadow: inset 0 0 0 2px #f5d06c, 0 2px 5px rgba(0,0,0,0.35);
+        radial-gradient(circle at 50% 50%, rgba(226, 194, 125, 0.22) 0%, transparent 62%),
+        repeating-linear-gradient(45deg, rgba(197, 160, 89, 0.32) 0, rgba(197, 160, 89, 0.32) 1px, transparent 1px, transparent 7px),
+        repeating-linear-gradient(-45deg, rgba(197, 160, 89, 0.32) 0, rgba(197, 160, 89, 0.32) 1px, transparent 1px, transparent 7px);
+      border: 2px solid #FCFBF7;
+      box-shadow: inset 0 0 0 1.5px #C5A059, 0 3px 8px rgba(0,0,0,0.38);
     }
 
-    /* 溫潤捲軸 */
-    .scroll-warm::-webkit-scrollbar { width: 6px; height: 6px; }
-    .scroll-warm::-webkit-scrollbar-track { background: rgba(0, 0, 0, 0.12); border-radius: 4px; }
-    .scroll-warm::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.45); border-radius: 4px; }
-
-    /* 動畫 */
-    @keyframes floatSoft {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-5px); }
+    /* 3D Perspective Card Container */
+    .card-slot {
+      perspective: 900px;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+      will-change: transform, opacity;
     }
-    .anim-float { animation: floatSoft 3.2s ease-in-out infinite; }
-
-    @keyframes bankerPulse {
-      0%, 100% { box-shadow: 0 0 0 3px #facc15, 0 0 14px rgba(250, 204, 21, 0.85); }
-      50% { box-shadow: 0 0 0 5px #fef08a, 0 0 22px rgba(250, 204, 21, 1); }
+    .card-slot.is-dealt-hidden {
+      opacity: 0;
+      pointer-events: none;
     }
-    .banker-ring { animation: bankerPulse 1.1s infinite; }
-
-    @keyframes roulettePop {
-      0%, 100% { box-shadow: 0 0 0 4px #ff9900, 0 0 20px rgba(255, 180, 0, 1); transform: scale(1.06); }
+    .card-slot.card-selected {
+      transform: translate3d(0, -14px, 0);
     }
-    .roulette-ring { animation: roulettePop 0.18s linear; }
-
-    @keyframes dealIn {
-      0% { opacity: 0; transform: scale(0.55) translateY(-16px); }
-      100% { opacity: 1; transform: scale(1) translateY(0); }
+    .card-slot.card-selected .card-front {
+      box-shadow: 0 0 0 2px #E2C27D, 0 10px 20px rgba(0, 0, 0, 0.45);
     }
-    .anim-deal { animation: dealIn 0.2s ease-out forwards; }
-
-    @keyframes stampPop {
-      0% { opacity: 0; transform: scale(1.9) rotate(-6deg); }
-      75% { opacity: 1; transform: scale(0.95) rotate(2deg); }
-      100% { opacity: 1; transform: scale(1) rotate(0deg); }
+    .card-slot.card-5th-glow .card-front {
+      box-shadow: 0 0 0 2px #E2C27D, 0 0 16px rgba(226, 194, 125, 0.8);
     }
-    .anim-stamp { animation: stampPop 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards; }
 
-    @keyframes scoreFloat {
-      0% { opacity: 0; transform: translateY(8px) scale(0.85); }
-      18% { opacity: 1; transform: translateY(-4px) scale(1.12); }
-      85% { opacity: 1; transform: translateY(-18px) scale(1); }
-      100% { opacity: 0; transform: translateY(-28px) scale(0.95); }
+    .card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
     }
-    .anim-score { animation: scoreFloat 2.8s ease-out forwards; }
+    .card-inner.is-face-down {
+      transform: rotateY(180deg);
+    }
 
-    /* 自訂橘色圓形單選/複選框 */
-    .chk-orange {
-      accent-color: #f27c1e;
-      width: 17px;
-      height: 17px;
+    .card-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: inherit;
+    }
+    .card-front {
+      background: linear-gradient(165deg, #FFFFFF 0%, #FAF8F3 100%);
+      border: 1px solid #D6CFC2;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.32);
+      transform: rotateY(0deg);
+    }
+    .card-back {
+      transform: rotateY(180deg);
+    }
+
+    /* GPU Flying Card Clone */
+    .flying-card {
+      position: fixed;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      will-change: transform, opacity;
+      border-radius: 8px;
+      z-index: 65;
+    }
+
+    /* GPU Flying Chip Clone */
+    .flying-chip {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 24px;
+      height: 24px;
+      pointer-events: none;
+      will-change: transform, opacity;
+      z-index: 66;
+    }
+
+    /* Seat & Table Animations */
+    @keyframes bankerGlow {
+      0%, 100% { box-shadow: 0 0 0 2px #E2C27D, 0 0 16px rgba(226, 194, 125, 0.75); }
+      50% { box-shadow: 0 0 0 3px #FFF3D1, 0 0 24px rgba(226, 194, 125, 0.98); }
+    }
+    .banker-active-ring { animation: bankerGlow 1.3s ease-in-out infinite; }
+
+    @keyframes rouletteFlash {
+      0%, 100% { box-shadow: 0 0 0 3px #E2C27D, 0 0 24px rgba(226, 194, 125, 1); transform: scale(1.06); }
+    }
+    .roulette-highlight { animation: rouletteFlash 0.16s linear; }
+
+    @keyframes stampReveal {
+      0% { opacity: 0; transform: translateX(-50%) scale(1.5); }
+      70% { opacity: 1; transform: translateX(-50%) scale(0.95); }
+      100% { opacity: 1; transform: translateX(-50%) scale(1); }
+    }
+    .anim-stamp { animation: stampReveal 0.26s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+    @keyframes deltaRise {
+      0% { opacity: 0; transform: translate(-50%, 6px) scale(0.88); }
+      16% { opacity: 1; transform: translate(-50%, -4px) scale(1.08); }
+      82% { opacity: 1; transform: translate(-50%, -18px) scale(1); }
+      100% { opacity: 0; transform: translate(-50%, -26px) scale(0.95); }
+    }
+    .anim-delta { animation: deltaRise 2.6s ease-out forwards; }
+
+    /* Custom Scrollbar */
+    .lux-scroll::-webkit-scrollbar { width: 5px; height: 5px; }
+    .lux-scroll::-webkit-scrollbar-track { background: rgba(30, 28, 26, 0.06); border-radius: 4px; }
+    .lux-scroll::-webkit-scrollbar-thumb { background: rgba(197, 160, 89, 0.55); border-radius: 4px; }
+
+    /* Custom Accent Checkbox/Radio */
+    .lux-check {
+      accent-color: #0E4B39;
+      width: 16px;
+      height: 16px;
       cursor: pointer;
     }
 
-    #portrait-tip { display: none; }
+    /* Portrait Orientation Overlay for Mobile */
+    #portrait-overlay { display: none; }
     @media (orientation: portrait) and (max-width: 900px) {
-      #portrait-tip { display: flex; }
+      #portrait-overlay { display: flex; }
     }
   </style>
 </head>
-<body class="w-screen h-[100dvh] overflow-hidden flex items-center justify-center bg-[#12304f]">
+<body class="w-screen h-[100dvh] overflow-hidden flex items-center justify-center bg-[#161311]">
 
-  <!-- 直立螢幕提示 -->
-  <div id="portrait-tip" class="fixed top-2 left-1/2 -translate-x-1/2 z-[90] items-center gap-2 bg-[#faf5e8] border-2 border-[#2e5945] text-[#2b2218] px-3.5 py-1 rounded-full text-xs font-bold shadow-xl">
-    <span>請將手機橫向瀏覽，獲得最佳 16:9 牌桌體驗</span>
-    <button onclick="this.parentElement.style.display='none'" class="text-[#2e5945] font-black ml-1">✕</button>
+  <!-- Dedicated GPU Flying Animation Layer -->
+  <div id="deal-anim-layer" class="fixed inset-0 pointer-events-none z-[60] overflow-hidden"></div>
+
+  <!-- Mobile Portrait Rotate Prompt -->
+  <div id="portrait-overlay" class="fixed inset-0 z-[95] bg-[#161311]/95 backdrop-blur-md flex-col items-center justify-center p-8 text-center">
+    <div class="w-16 h-16 mb-5 text-[#E2C27D]" data-svg="rotatePhone"></div>
+    <h2 class="font-serif-lux text-xl font-bold text-[#FCFBF7] tracking-widest mb-2">請將裝置轉為橫向</h2>
+    <p class="text-xs text-[#E7E2D8]/80 max-w-xs leading-relaxed mb-6">「雞槌娛樂」採 16:9 澳門私人會所寬螢幕牌桌設計，橫向瀏覽可獲得最流暢的發牌與算牛手感。</p>
+    <button onclick="this.parentElement.style.display='none'" class="btn-lux btn-gold-vip px-6 py-2 rounded-lg text-xs">仍要以直向預覽</button>
   </div>
 
-  <!-- 16:9 橫向主舞台 -->
-  <div id="app-stage" class="relative w-full h-full max-w-[1440px] max-h-[840px] overflow-hidden sm:border-2 sm:border-[#8ab8e6]/60 sm:shadow-2xl flex flex-col">
+  <!-- 16:9 Landscape Main Stage -->
+  <div id="app-stage" class="relative w-full h-full max-w-[1440px] max-h-[840px] overflow-hidden sm:border sm:border-[#C5A059]/40 sm:shadow-2xl flex flex-col">
 
     <!-- ========================================================================
-         畫面 1：登入頁 (LOGIN)
+         SCREEN 1: LOGIN SCREEN (ARCHITECTURAL MARBLE & GOLD FOYER)
          ======================================================================== -->
-    <section id="screen-login" class="relative w-full h-full bg-bay-sky flex flex-col items-center justify-between py-5 px-6 overflow-hidden">
-      <!-- 晴朗海灣都市剪影 SVG -->
-      <svg class="absolute bottom-0 left-0 w-full h-[46%] pointer-events-none z-0" viewBox="0 0 1440 320" preserveAspectRatio="none">
-        <!-- 溫暖落日海面反光 -->
-        <rect x="0" y="248" width="1440" height="72" fill="#2c6eb5" opacity="0.72"/>
-        <ellipse cx="720" cy="252" rx="340" ry="18" fill="#ffe19c" opacity="0.55"/>
-        <!-- 遠景淡藍都市 -->
-        <path fill="#3b78b8" opacity="0.65" d="M0,250 L0,175 L70,175 L70,120 L145,120 L145,160 L230,160 L230,85 L315,85 L315,155 L420,155 L420,105 L510,105 L510,170 L640,170 L640,90 L730,90 L730,145 L860,145 L860,70 L950,70 L950,155 L1080,155 L1080,100 L1185,100 L1185,165 L1310,165 L1310,115 L1440,115 L1440,250 Z"/>
-        <!-- 近景深藍都市與暖黃窗燈 -->
-        <path fill="#1f4c7d" d="M0,252 L0,195 L95,195 L95,140 L175,140 L175,185 L280,185 L280,115 L370,115 L370,190 L490,190 L490,130 L575,130 L575,205 L780,205 L780,120 L875,120 L875,185 L1020,185 L1020,135 L1120,135 L1120,195 L1260,195 L1260,145 L1365,145 L1365,190 L1440,190 L1440,252 Z"/>
-        <g fill="#ffe694" opacity="0.88">
-          <rect x="112" y="155" width="9" height="12" rx="1"/><rect x="132" y="155" width="9" height="12" rx="1"/><rect x="152" y="155" width="9" height="12" rx="1"/>
-          <rect x="300" y="132" width="10" height="14" rx="1"/><rect x="322" y="132" width="10" height="14" rx="1"/><rect x="344" y="132" width="10" height="14" rx="1"/>
-          <rect x="512" y="148" width="10" height="14" rx="1"/><rect x="534" y="148" width="10" height="14" rx="1"/>
-          <rect x="802" y="138" width="11" height="15" rx="1"/><rect x="826" y="138" width="11" height="15" rx="1"/><rect x="850" y="138" width="11" height="15" rx="1"/>
-          <rect x="1042" y="152" width="10" height="14" rx="1"/><rect x="1066" y="152" width="10" height="14" rx="1"/>
-        </g>
+    <section id="screen-login" class="relative w-full h-full bg-marble-foyer flex flex-col items-center justify-between py-6 px-8 overflow-hidden">
+      <!-- Subtle Architectural Gold Linework -->
+      <svg class="absolute inset-0 w-full h-full pointer-events-none opacity-35" viewBox="0 0 1440 810" preserveAspectRatio="none">
+        <line x1="60" y1="60" x2="1380" y2="60" stroke="#C5A059" stroke-width="1"/>
+        <line x1="60" y1="750" x2="1380" y2="750" stroke="#C5A059" stroke-width="1"/>
+        <line x1="60" y1="60" x2="60" y2="750" stroke="#C5A059" stroke-width="1"/>
+        <line x1="1380" y1="60" x2="1380" y2="750" stroke="#C5A059" stroke-width="1"/>
+        <circle cx="720" cy="405" r="320" fill="none" stroke="#C5A059" stroke-width="0.7" stroke-dasharray="4 8"/>
       </svg>
 
-      <!-- 右上音效鈕 -->
-      <div class="relative z-10 w-full flex justify-end">
-        <button onclick="toggleSound()" class="sound-btn btn-3d btn-sky w-10 h-10 rounded-full flex items-center justify-center"></button>
+      <!-- Top Bar -->
+      <div class="relative z-10 w-full flex items-center justify-between">
+        <div class="text-[11px] font-bold tracking-[0.25em] text-[#8E6D32] uppercase">Macau Grand VIP Salon</div>
+        <button onclick="toggleSound()" class="sound-btn btn-lux btn-ivory-vip w-9 h-9 rounded-full flex items-center justify-center text-[#1E1C1A]"></button>
       </div>
 
-      <!-- 中央金色立體「雞槌娛樂」SVG 品牌徽章 -->
+      <!-- Center Brand Emblem & Login Actions -->
       <div class="relative z-10 flex flex-col items-center">
-        <div class="anim-float">
-          <svg width="360" height="142" viewBox="0 0 360 142" class="drop-shadow-[0_10px_18px_rgba(15,38,70,0.45)] max-w-[85vw] h-auto">
-            <defs>
-              <linearGradient id="plaqueGold" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#fff4b8"/>
-                <stop offset="45%" stop-color="#f7b928"/>
-                <stop offset="100%" stop-color="#b86b08"/>
-              </linearGradient>
-              <linearGradient id="plaqueInner" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#c92a2a"/>
-                <stop offset="100%" stop-color="#7d1313"/>
-              </linearGradient>
-              <linearGradient id="textGold" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#ffffff"/>
-                <stop offset="35%" stop-color="#ffe785"/>
-                <stop offset="100%" stop-color="#f09a11"/>
-              </linearGradient>
-            </defs>
-            <!-- 頂部金牛角與皇冠裝飾 -->
-            <path d="M136 32 C122 14, 140 8, 152 24 L180 10 L208 24 C220 8, 238 14, 224 32 Z" fill="url(#plaqueGold)" stroke="#7a4304" stroke-width="2.5"/>
-            <circle cx="180" cy="14" r="5" fill="#fff7cc" stroke="#8a4b04" stroke-width="1.5"/>
-            <!-- 牌匾外框 -->
-            <rect x="18" y="28" width="324" height="92" rx="26" fill="url(#plaqueGold)" stroke="#754104" stroke-width="3.5"/>
-            <rect x="27" y="36" width="306" height="76" rx="20" fill="url(#plaqueInner)" stroke="#ffe58f" stroke-width="2"/>
-            <!-- 左右撲克花色點綴 -->
-            <text x="48" y="83" fill="#ffe58f" font-size="22" font-weight="900">♠</text>
-            <text x="294" y="83" fill="#ffe58f" font-size="22" font-weight="900">♥</text>
-            <!-- 主標題 -->
-            <text x="180" y="88" text-anchor="middle" font-size="46" font-weight="900" letter-spacing="8" fill="#521400" transform="translate(0,3)">雞槌娛樂</text>
-            <text x="180" y="88" text-anchor="middle" font-size="46" font-weight="900" letter-spacing="8" fill="url(#textGold)" stroke="#78350f" stroke-width="1.2">雞槌娛樂</text>
-            <!-- 副標緞帶 -->
-            <rect x="102" y="112" width="156" height="22" rx="11" fill="#1f4c7d" stroke="#ffe082" stroke-width="2"/>
-            <text x="180" y="127" text-anchor="middle" font-size="11" font-weight="800" fill="#fffbeb" letter-spacing="2">台灣房卡俱樂部 · 搶莊妞妞</text>
-          </svg>
+        <div class="w-16 h-16 mb-3" data-svg="bullCrest"></div>
+        <div class="text-[11px] font-bold tracking-[0.38em] text-[#8E6D32] uppercase mb-1">JICHUI ENTERTAINMENT</div>
+        <h1 class="font-serif-lux text-4xl sm:text-5xl font-black tracking-[0.22em] text-[#1E1C1A] pl-[0.22em]">雞槌娛樂</h1>
+        <div class="mt-2.5 flex items-center gap-3">
+          <span class="h-[1px] w-12 bg-[#C5A059]"></span>
+          <span class="text-xs font-bold tracking-[0.2em] text-[#7A1C24]">御璽俱樂部 · 六人搶莊妞妞</span>
+          <span class="h-[1px] w-12 bg-[#C5A059]"></span>
         </div>
 
-        <!-- 登入按鈕組 -->
-        <div class="mt-5 flex flex-wrap items-center justify-center gap-3">
-          <button onclick="loginApp('Apple')" class="btn-3d px-6 py-2.5 rounded-xl bg-white text-slate-900 border-2 border-slate-200 shadow-[0_3px_0_#94a3b8] text-sm flex items-center gap-2">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.68-.82 1.14-1.97 1.01-3.11-.98.04-2.17.65-2.87 1.47-.62.72-1.17 1.89-1.02 3 .11.01 2.2.09 2.88-1.36z"/></svg>
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3.5">
+          <button onclick="loginApp('Apple')" class="btn-lux btn-charcoal-vip px-6 py-2.5 rounded-lg text-xs sm:text-sm flex items-center gap-2.5">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.68-.82 1.14-1.97 1.01-3.11-.98.04-2.17.65-2.87 1.47-.62.72-1.17 1.89-1.02 3 .11.01 2.2.09 2.88-1.36z"/></svg>
             <span>使用 Apple 登入</span>
           </button>
 
-          <button onclick="loginApp('LINE')" class="btn-3d px-6 py-2.5 rounded-xl bg-[#06C755] text-white border-2 border-[#7ef5ac] shadow-[0_3px_0_#04873a] text-sm flex items-center gap-2">
+          <button onclick="loginApp('LINE')" class="btn-lux px-6 py-2.5 rounded-lg bg-[#06C755] text-white border border-[#05A847] shadow-md text-xs sm:text-sm flex items-center gap-2">
             <span class="px-1.5 py-0.5 rounded bg-white text-[#06C755] text-[10px] font-black leading-none">LINE</span>
             <span>使用 LINE 登入</span>
           </button>
 
-          <button onclick="loginApp('訪客快速體驗')" class="btn-3d btn-gold px-6 py-2.5 rounded-xl text-sm flex items-center gap-1.5">
-            <span>訪客快速體驗</span>
+          <button onclick="loginApp('快速體驗')" class="btn-lux btn-gold-vip px-6 py-2.5 rounded-lg text-xs sm:text-sm">
+            <span>快速體驗登入</span>
           </button>
         </div>
       </div>
 
-      <!-- 底部台灣分級警語 -->
-      <div class="relative z-10 bg-[#102b47]/80 px-5 py-1.5 rounded-full border border-white/25 text-center text-[11px] text-white/95 shadow">
-        <span class="font-bold text-[#ffe270]">輔18級：</span>本遊戲為純虛擬房卡社交棋牌，不提供現金交易賭博，亦無機會贏得現金或實體獎品。
+      <!-- Compliance Footer -->
+      <div class="relative z-10 text-[11px] text-[#5C554C] text-center bg-[#FCFBF7]/80 px-5 py-1.5 rounded-full border border-[#C5A059]/40">
+        <span class="font-bold text-[#7A1C24]">分級警語 18+：</span>本軟體為純虛擬房卡社交棋牌，不提供現金交易賭博，亦無機會贏得現金或實體獎品。
       </div>
     </section>
 
     <!-- ========================================================================
-         畫面 2：總大廳 (MAIN LOBBY)
+         SCREEN 2: MAIN LOBBY
          ======================================================================== -->
-    <section id="screen-main-lobby" class="hidden relative w-full h-full bg-bay-sky flex-col justify-between overflow-hidden">
-      <!-- 背景海灣剪影 -->
-      <svg class="absolute bottom-0 left-0 w-full h-[40%] pointer-events-none z-0 opacity-85" viewBox="0 0 1440 280" preserveAspectRatio="none">
-        <rect x="0" y="215" width="1440" height="65" fill="#2964a6" opacity="0.65"/>
-        <path fill="#275c96" opacity="0.8" d="M0,220 L0,165 L110,165 L110,110 L210,110 L210,155 L340,155 L340,90 L440,90 L440,165 L610,165 L610,105 L720,105 L720,150 L910,150 L910,85 L1030,85 L1030,160 L1210,160 L1210,115 L1330,115 L1330,165 L1440,165 L1440,220 Z"/>
-      </svg>
-
-      <!-- 頂部金屬銀藍導覽列 -->
-      <header class="relative z-10 h-14 shrink-0 px-4 lg:px-6 bar-silver-blue flex items-center justify-between gap-3">
-        <!-- 玩家資訊 -->
-        <div class="flex items-center gap-2.5">
-          <div id="main-user-avatar" class="w-10 h-10 rounded-xl bg-[#faf5e8] border-2 border-[#f5b423] shadow overflow-hidden flex items-center justify-center shrink-0"></div>
+    <section id="screen-main-lobby" class="hidden relative w-full h-full bg-marble-foyer flex-col justify-between overflow-hidden">
+      <!-- Top Bar -->
+      <header class="relative z-10 h-14 shrink-0 px-4 lg:px-6 lux-header flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div id="main-user-avatar" class="w-10 h-10 rounded-full border-2 border-[#C5A059] shadow-sm overflow-hidden shrink-0"></div>
           <div class="leading-tight">
-            <div class="text-sm font-black text-white drop-shadow">雞槌戰神</div>
-            <button onclick="copyText('682419', '已複製玩家 ID：682419')" class="text-[11px] text-[#ffe270] hover:text-white font-bold flex items-center gap-1">
-              <span>ID: 682419</span>
-              <span class="inline-block w-3 h-3" data-svg="copy"></span>
+            <div class="text-sm font-bold text-[#1E1C1A] flex items-center gap-1.5">
+              <span>陳志豪</span>
+              <span class="px-1.5 py-0.5 text-[9px] font-bold tracking-wider rounded bg-[#0E4B39] text-[#E2C27D]">VIP</span>
+            </div>
+            <button onclick="copyText('880168', '已複製玩家 ID：880168')" class="text-[11px] text-[#6B6359] hover:text-[#1E1C1A] flex items-center gap-1">
+              <span>ID: 880168</span>
+              <span class="w-3 h-3 inline-flex" data-svg="copy"></span>
             </button>
           </div>
         </div>
 
-        <!-- 房卡膠囊 & 音效設定 -->
-        <div class="flex items-center gap-2.5">
-          <div class="flex items-center gap-2 bg-[#163150] border-2 border-[#f5b423] rounded-full pl-2.5 pr-1 py-0.5 shadow-inner">
-            <span class="w-5 h-5 inline-flex items-center justify-center" data-svg="houseCard"></span>
-            <span id="main-personal-cards" class="text-sm font-black text-[#ffe270] pr-1">120</span>
-            <button onclick="openModal('modal-shop')" class="btn-3d btn-orange w-6 h-6 rounded-full flex items-center justify-center text-sm leading-none">+</button>
-          </div>
+        <div class="hidden md:flex items-center gap-2 font-serif-lux text-lg font-black tracking-[0.2em] text-[#1E1C1A]">
+          <span class="w-5 h-5 inline-flex" data-svg="bullCrest"></span>
+          <span>雞槌娛樂</span>
+        </div>
 
-          <button onclick="toggleSound()" class="sound-btn btn-3d btn-sky w-9 h-9 rounded-xl flex items-center justify-center"></button>
-          <button onclick="openModal('modal-settings')" class="btn-3d btn-sky w-9 h-9 rounded-xl flex items-center justify-center" data-svg="gear"></button>
+        <div class="flex items-center gap-2.5">
+          <!-- Room Card Balance -->
+          <div class="flex items-center gap-2 bg-[#FCFBF7] border border-[#C5A059] rounded-full pl-2.5 pr-1 py-0.5 shadow-sm">
+            <span class="w-4 h-4 inline-flex" data-svg="houseCard"></span>
+            <span id="main-personal-cards" class="text-xs font-black text-[#1E1C1A] pr-0.5">128</span>
+            <button onclick="openModal('modal-shop')" class="btn-lux btn-gold-vip w-6 h-6 rounded-full flex items-center justify-center text-sm leading-none">+</button>
+          </div>
+          <button onclick="toggleSound()" class="sound-btn btn-lux btn-ivory-vip w-9 h-9 rounded-lg flex items-center justify-center"></button>
+          <button onclick="openModal('modal-table-rules')" class="btn-lux btn-ivory-vip w-9 h-9 rounded-lg flex items-center justify-center text-xs font-black">規</button>
+          <button onclick="openModal('modal-settings')" class="btn-lux btn-ivory-vip w-9 h-9 rounded-lg flex items-center justify-center" data-svg="gear"></button>
         </div>
       </header>
 
-      <!-- 中央三大立體象牙金鉚釘遊戲卡片 -->
-      <main class="relative z-10 flex-1 min-h-0 flex items-center justify-center px-6 py-4">
+      <!-- Center 3 Luxury Game Cards -->
+      <main class="relative z-10 flex-1 min-h-0 flex items-center justify-center px-6 py-5">
         <div class="w-full max-w-4xl grid grid-cols-3 gap-5 lg:gap-7 h-full max-h-[340px]">
 
-          <!-- 1. 經典妞妞 (主打) -->
-          <div onclick="enterClubHall()" class="ivory-game-card cursor-pointer rounded-3xl p-4 flex flex-col items-center justify-between">
-            <span class="rivet top-2.5 left-2.5"></span><span class="rivet top-2.5 right-2.5"></span>
-            <span class="rivet bottom-2.5 left-2.5"></span><span class="rivet bottom-2.5 right-2.5"></span>
-            <div class="w-full flex justify-between items-center px-2">
-              <span class="px-2.5 py-0.5 rounded-full bg-[#e03838] text-white text-[10px] font-black shadow">熱門主打</span>
-              <span class="text-[11px] font-black text-[#198245]">6人開房</span>
+          <!-- 1. 經典妞妞 -->
+          <div onclick="enterClubHall()" class="lux-card cursor-pointer rounded-2xl p-5 flex flex-col items-center justify-between relative overflow-hidden">
+            <div class="w-full flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded bg-[#7A1C24] text-[#FCFBF7] text-[10px] font-bold tracking-wider">VIP 主打</span>
+              <span class="text-[11px] font-bold text-[#0E4B39]">6 人私人房</span>
             </div>
-            <!-- 牛仔金牛與撲克牌 SVG 主視覺 -->
-            <div class="w-28 h-28 lg:w-32 lg:h-32 flex items-center justify-center" data-svg="gameNiuniu"></div>
+            <div class="w-28 h-28 lg:w-32 lg:h-32 rounded-2xl bg-gradient-to-br from-[#0E4B39] to-[#083024] border border-[#C5A059] shadow-inner flex items-center justify-center p-4">
+              <div class="w-full h-full" data-svg="bullCrest"></div>
+            </div>
             <div class="text-center">
-              <h2 class="text-xl lg:text-2xl font-black text-[#5c2c06]">經典妞妞</h2>
-              <p class="text-[11px] font-bold text-[#8a5a2b] mt-0.5">搶莊 / 一般 · 支援七升規則</p>
+              <h2 class="font-serif-lux text-xl lg:text-2xl font-black text-[#1E1C1A] tracking-wider">經典妞妞</h2>
+              <p class="text-[11px] text-[#6B6359] mt-0.5 font-medium">極速搶莊定莊 · 七升規則</p>
             </div>
           </div>
 
           <!-- 2. 台灣麻將 -->
-          <div onclick="showToast('「台灣麻將」俱樂部館建置中，敬請期待！')" class="ivory-game-card cursor-pointer rounded-3xl p-4 flex flex-col items-center justify-between opacity-95">
-            <span class="rivet top-2.5 left-2.5"></span><span class="rivet top-2.5 right-2.5"></span>
-            <span class="rivet bottom-2.5 left-2.5"></span><span class="rivet bottom-2.5 right-2.5"></span>
-            <div class="w-full flex justify-end px-2">
-              <span class="px-2.5 py-0.5 rounded-full bg-[#64748b] text-white text-[10px] font-black">敬請期待</span>
+          <div onclick="showToast('「台灣麻將」御璽專館籌備中，敬請期待')" class="lux-card cursor-pointer rounded-2xl p-5 flex flex-col items-center justify-between opacity-90">
+            <div class="w-full flex justify-end">
+              <span class="px-2.5 py-0.5 rounded bg-[#E7E2D8] text-[#5C554C] text-[10px] font-bold tracking-wider">敬請期待</span>
             </div>
-            <div class="w-28 h-28 lg:w-32 lg:h-32 flex items-center justify-center" data-svg="gameMahjong"></div>
+            <div class="w-28 h-28 lg:w-32 lg:h-32 rounded-2xl bg-[#F1ECE1] border border-[#C5A059]/50 flex items-center justify-center p-3">
+              <div class="w-full h-full" data-svg="gameMahjong"></div>
+            </div>
             <div class="text-center">
-              <h2 class="text-xl lg:text-2xl font-black text-[#2e5945]">台灣麻將</h2>
-              <p class="text-[11px] font-bold text-[#6b7280] mt-0.5">北部 / 南部 16張開房</p>
+              <h2 class="font-serif-lux text-xl lg:text-2xl font-black text-[#3F3A35] tracking-wider">台灣麻將</h2>
+              <p class="text-[11px] text-[#7D756B] mt-0.5 font-medium">北部 / 南部 16張開房</p>
             </div>
           </div>
 
           <!-- 3. 德州撲克 -->
-          <div onclick="showToast('「德州撲克」競技館建置中，敬請期待！')" class="ivory-game-card cursor-pointer rounded-3xl p-4 flex flex-col items-center justify-between opacity-95">
-            <span class="rivet top-2.5 left-2.5"></span><span class="rivet top-2.5 right-2.5"></span>
-            <span class="rivet bottom-2.5 left-2.5"></span><span class="rivet bottom-2.5 right-2.5"></span>
-            <div class="w-full flex justify-end px-2">
-              <span class="px-2.5 py-0.5 rounded-full bg-[#64748b] text-white text-[10px] font-black">敬請期待</span>
+          <div onclick="showToast('「德州撲克」私人沙龍籌備中，敬請期待')" class="lux-card cursor-pointer rounded-2xl p-5 flex flex-col items-center justify-between opacity-90">
+            <div class="w-full flex justify-end">
+              <span class="px-2.5 py-0.5 rounded bg-[#E7E2D8] text-[#5C554C] text-[10px] font-bold tracking-wider">敬請期待</span>
             </div>
-            <div class="w-28 h-28 lg:w-32 lg:h-32 flex items-center justify-center" data-svg="gamePoker"></div>
+            <div class="w-28 h-28 lg:w-32 lg:h-32 rounded-2xl bg-[#F1ECE1] border border-[#C5A059]/50 flex items-center justify-center p-3">
+              <div class="w-full h-full" data-svg="gamePoker"></div>
+            </div>
             <div class="text-center">
-              <h2 class="text-xl lg:text-2xl font-black text-[#1e3a5f]">德州撲克</h2>
-              <p class="text-[11px] font-bold text-[#6b7280] mt-0.5">多桌盲注 · 好友俱樂部</p>
+              <h2 class="font-serif-lux text-xl lg:text-2xl font-black text-[#3F3A35] tracking-wider">德州撲克</h2>
+              <p class="text-[11px] text-[#7D756B] mt-0.5 font-medium">多桌盲注 · 精英俱樂部</p>
             </div>
           </div>
 
         </div>
       </main>
 
-      <!-- 底部金屬藍導覽列 + 醒目金色獎盃俱樂部按鈕 -->
-      <footer class="relative z-10 h-14 shrink-0 px-4 lg:px-6 bar-silver-blue border-t-2 border-[#8ab8e6] border-b-0 flex items-center justify-between">
+      <!-- Bottom Bar -->
+      <footer class="relative z-10 h-14 shrink-0 px-4 lg:px-6 lux-footer flex items-center justify-between">
         <div class="flex items-center gap-2.5">
-          <button onclick="openMainHistory()" class="btn-3d btn-sky px-3.5 py-1.5 rounded-xl text-xs flex items-center gap-1.5">
-            <span class="w-4 h-4 inline-flex" data-svg="history"></span><span>對戰紀錄</span>
+          <button onclick="openMainHistory()" class="btn-lux btn-ivory-vip px-3.5 py-1.5 rounded-lg text-xs flex items-center gap-1.5">
+            <span class="w-4 h-4 inline-flex text-[#0E4B39]" data-svg="history"></span><span>對戰紀錄</span>
           </button>
-          <button onclick="openModal('modal-support')" class="btn-3d btn-sky px-3.5 py-1.5 rounded-xl text-xs flex items-center gap-1.5">
-            <span class="w-4 h-4 inline-flex" data-svg="support"></span><span>客服中心</span>
+          <button onclick="openModal('modal-support')" class="btn-lux btn-ivory-vip px-3.5 py-1.5 rounded-lg text-xs flex items-center gap-1.5">
+            <span class="w-4 h-4 inline-flex text-[#0E4B39]" data-svg="support"></span><span>客服中心</span>
           </button>
-          <button onclick="openModal('modal-shop')" class="btn-3d btn-orange px-3.5 py-1.5 rounded-xl text-xs flex items-center gap-1.5">
-            <span class="w-4 h-4 inline-flex" data-svg="shop"></span><span>房卡商城</span>
+          <button onclick="openModal('modal-shop')" class="btn-lux btn-ivory-vip px-3.5 py-1.5 rounded-lg text-xs flex items-center gap-1.5">
+            <span class="w-4 h-4 inline-flex text-[#8E6D32]" data-svg="shop"></span><span>房卡商城</span>
           </button>
         </div>
 
-        <button onclick="enterClubHall()" class="btn-3d btn-gold -mt-3 px-6 py-2.5 rounded-2xl text-sm lg:text-base flex items-center gap-2 shadow-[0_5px_0_#945905,0_8px_18px_rgba(0,0,0,0.4)]">
-          <span class="w-6 h-6 inline-flex" data-svg="trophyClub"></span>
-          <span>俱樂部 Club</span>
+        <button onclick="enterClubHall()" class="btn-lux btn-burgundy-vip -mt-2 px-6 py-2.5 rounded-xl text-sm flex items-center gap-2 shadow-lg">
+          <span class="w-5 h-5 inline-flex" data-svg="clubShield"></span>
+          <span class="font-serif-lux tracking-widest">俱樂部 CLUB</span>
         </button>
       </footer>
     </section>
 
     <!-- ========================================================================
-         畫面 3：俱樂部（公會）大廳 (CLUB HALL)
+         SCREEN 3: CLUB (公會) LOBBY
          ======================================================================== -->
-    <section id="screen-club-hall" class="hidden relative w-full h-full bg-emerald-hall flex-col overflow-hidden">
-      <!-- 頂部金屬銀藍資訊列 -->
-      <header class="h-14 shrink-0 px-3 lg:px-5 bar-silver-blue flex items-center justify-between gap-2">
+    <section id="screen-club-hall" class="hidden relative w-full h-full bg-club-salon flex-col overflow-hidden">
+      <!-- Top Bar -->
+      <header class="h-14 shrink-0 px-3 lg:px-5 lux-header flex items-center justify-between gap-2">
         <div class="flex items-center gap-2.5 min-w-0">
-          <!-- 公會徽章 (點擊開公會資訊) -->
-          <div onclick="openClubInfoModal()" class="cursor-pointer flex items-center gap-2 bg-[#173659] hover:bg-[#1e4570] border-2 border-[#f5b423] rounded-xl px-2.5 py-1 transition shadow">
-            <span class="w-7 h-7 inline-flex shrink-0" data-svg="trophyClub"></span>
+          <!-- Club Badge -->
+          <div onclick="openClubInfoModal()" class="cursor-pointer flex items-center gap-2 bg-[#0E4B39] hover:bg-[#135D47] border border-[#C5A059] rounded-xl px-3 py-1 transition shadow-sm">
+            <span class="w-6 h-6 inline-flex shrink-0" data-svg="clubShield"></span>
             <div class="leading-tight truncate">
-              <div class="text-xs sm:text-sm font-black text-white flex items-center gap-1">
-                <span id="club-hdr-name">雞槌歡樂會</span>
-                <span class="w-3.5 h-3.5 inline-flex" data-svg="info"></span>
+              <div class="text-xs sm:text-sm font-bold text-[#FCFBF7] flex items-center gap-1">
+                <span id="club-hdr-name" class="font-serif-lux tracking-wide">澳門御璽俱樂部</span>
               </div>
-              <div class="text-[10px] text-[#ffe270] font-bold">ID: <span id="club-hdr-id">886888</span></div>
+              <div class="text-[10px] text-[#E2C27D] font-medium">ID: <span id="club-hdr-id">668899</span></div>
             </div>
           </div>
 
-          <!-- 公會房卡池 -->
-          <div class="hidden md:flex items-center gap-1.5 bg-[#163150] border border-[#8ab8e6]/60 rounded-xl px-2.5 py-1 text-xs text-white font-bold">
+          <!-- Club Card Pool -->
+          <div class="hidden md:flex items-center gap-1.5 bg-[#FCFBF7] border border-[#C5A059]/60 rounded-lg px-2.5 py-1 text-xs font-bold">
             <span class="w-4 h-4 inline-flex" data-svg="houseCard"></span>
-            <span class="text-sky-200">公會卡</span>
-            <span id="club-hdr-pool" class="text-[#ffe270] font-black">3,620</span>
+            <span class="text-[#6B6359]">公會卡</span>
+            <span id="club-hdr-pool" class="text-[#1E1C1A] font-black">2,450</span>
           </div>
 
-          <!-- 個人本公會即時積分 -->
-          <div class="flex items-center gap-1.5 bg-[#163150] border border-[#8ab8e6]/60 rounded-xl px-2.5 py-1 text-xs font-black">
-            <span class="w-5 h-5 inline-flex" data-svg="benCoin"></span>
-            <span id="club-hdr-score" class="text-[#6ef09c]">+480</span>
+          <!-- Personal Club Score -->
+          <div class="flex items-center gap-1.5 bg-[#FCFBF7] border border-[#C5A059]/60 rounded-lg px-2.5 py-1 text-xs font-black">
+            <span class="w-4 h-4 inline-flex" data-svg="benCoin"></span>
+            <span id="club-hdr-score" class="text-[#0E4B39]">0</span>
           </div>
         </div>
 
-        <!-- 返回總大廳 -->
-        <button onclick="backToMainLobby()" class="btn-3d btn-sky px-3.5 py-1.5 rounded-xl text-xs flex items-center gap-1.5 shrink-0">
-          <span class="w-4 h-4 inline-flex" data-svg="exitDoor"></span>
-          <span>總大廳</span>
+        <button onclick="backToMainLobby()" class="btn-lux btn-ivory-vip px-3.5 py-1.5 rounded-lg text-xs flex items-center gap-1.5 shrink-0">
+          <span class="w-4 h-4 inline-flex text-[#7A1C24]" data-svg="exitDoor"></span>
+          <span>返回大廳</span>
         </button>
       </header>
 
-      <!-- 次工具列：快速加入 / 創建房間 -->
-      <div class="h-11 shrink-0 px-4 bg-[#14523e]/85 border-b border-[#5cb07c]/50 flex items-center justify-between gap-2">
-        <div class="flex items-center gap-2">
-          <span class="px-3 py-1 rounded-full bg-[#e8b339] text-[#3d2200] text-xs font-black shadow">經典妞妞 (6人房)</span>
-          <span class="text-xs text-[#d1fae5] font-bold hidden sm:inline">點擊房間即可入座或觀戰</span>
+      <!-- Sub-toolbar -->
+      <div class="h-11 shrink-0 px-4 bg-[#E7E2D8]/80 border-b border-[#C5A059]/35 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5">
+          <span class="px-3 py-0.5 rounded bg-[#0E4B39] text-[#E2C27D] text-xs font-bold tracking-wider">經典妞妞 · 6人房</span>
+          <span class="text-xs text-[#5C554C] hidden sm:inline">定莊直發第 5 張，免下倍數極速開牌</span>
         </div>
         <div class="flex items-center gap-2">
-          <button onclick="quickJoinRoom()" class="btn-3d btn-sky px-4 py-1.5 rounded-xl text-xs">快速加入</button>
-          <button onclick="openModal('modal-create-room')" class="btn-3d btn-gold px-4 py-1.5 rounded-xl text-xs">＋ 創建房間</button>
+          <button onclick="quickJoinRoom()" class="btn-lux btn-ivory-vip px-4 py-1.5 rounded-lg text-xs">快速加入</button>
+          <button onclick="openModal('modal-create-room')" class="btn-lux btn-gold-vip px-4 py-1.5 rounded-lg text-xs">＋ 創建房間</button>
         </div>
       </div>
 
-      <!-- 主內容區 -->
+      <!-- Main Tab Area -->
       <div class="flex-1 min-h-0 overflow-hidden p-3 lg:p-4">
 
-        <!-- 頁籤 1：2 欄式明亮翡翠綠房間卡片列表 -->
-        <div id="club-tab-rooms" class="w-full h-full overflow-y-auto scroll-warm pr-1">
+        <!-- Tab 1: Rooms -->
+        <div id="club-tab-rooms" class="w-full h-full overflow-y-auto lux-scroll pr-1">
           <div id="room-list-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
         </div>
 
-        <!-- 頁籤 2：戰績 -->
+        <!-- Tab 2: Records -->
         <div id="club-tab-records" class="hidden w-full h-full flex-col gap-2.5">
-          <div class="flex flex-wrap items-center gap-2 bg-[#faf5e8] border-2 border-[#2e5945] p-2 rounded-xl shrink-0 text-xs text-[#2b2218]">
-            <span class="font-black">日期：</span>
-            <input id="rec-date-start" type="date" value="2026-11-20" class="bg-white border border-[#b5a484] rounded-lg px-2 py-1 font-bold" />
+          <div class="flex flex-wrap items-center gap-2 bg-[#FCFBF7] border border-[#C5A059]/60 p-2 rounded-xl shrink-0 text-xs">
+            <span class="font-bold text-[#5C554C]">日期：</span>
+            <input id="rec-date-start" type="date" value="2026-11-20" class="bg-[#F6F3EC] border border-[#C5A059]/50 rounded px-2 py-1 font-medium" />
             <span>至</span>
-            <input id="rec-date-end" type="date" value="2026-11-30" class="bg-white border border-[#b5a484] rounded-lg px-2 py-1 font-bold" />
-            <input id="rec-search-id" type="text" placeholder="輸入玩家 ID 或房號..." class="bg-white border border-[#b5a484] rounded-lg px-2.5 py-1 flex-1 min-w-[140px] font-bold" />
-            <button onclick="renderClubRecords()" class="btn-3d btn-sky px-4 py-1 rounded-lg text-xs flex items-center gap-1">
+            <input id="rec-date-end" type="date" value="2026-11-30" class="bg-[#F6F3EC] border border-[#C5A059]/50 rounded px-2 py-1 font-medium" />
+            <input id="rec-search-id" type="text" placeholder="搜尋玩家 ID 或房號..." class="bg-[#F6F3EC] border border-[#C5A059]/50 rounded px-2.5 py-1 flex-1 min-w-[140px]" />
+            <button onclick="renderClubRecords()" class="btn-lux btn-emerald-vip px-4 py-1 rounded text-xs flex items-center gap-1">
               <span class="w-3.5 h-3.5 inline-flex" data-svg="search"></span><span>搜尋</span>
             </button>
           </div>
-          <div class="flex-1 min-h-0 overflow-y-auto scroll-warm rounded-xl bg-[#faf5e8] border-2 border-[#2e5945] divide-y divide-[#dfd3b8]" id="records-list-container"></div>
+          <div class="flex-1 min-h-0 overflow-y-auto lux-scroll rounded-xl bg-[#FCFBF7] border border-[#C5A059]/55 divide-y divide-[#E7E2D8]" id="records-list-container"></div>
         </div>
 
-        <!-- 頁籤 3：排行 (含置底個人排名) -->
-        <div id="club-tab-ranking" class="hidden w-full h-full flex-col overflow-hidden rounded-xl bg-[#faf5e8] border-2 border-[#2e5945]">
-          <div class="grid grid-cols-12 px-3 py-2 bg-[#2e5945] text-white text-xs font-black shrink-0">
+        <!-- Tab 3: Leaderboard -->
+        <div id="club-tab-ranking" class="hidden w-full h-full flex-col overflow-hidden rounded-xl bg-[#FCFBF7] border border-[#C5A059]/60">
+          <div class="grid grid-cols-12 px-3 py-2 bg-[#0E4B39] text-[#E2C27D] text-xs font-bold shrink-0">
             <div class="col-span-2 text-center">排名</div>
-            <div class="col-span-4">玩家名稱 / ID</div>
+            <div class="col-span-4">會員名稱 / ID</div>
             <div class="col-span-2 text-right">積分</div>
-            <div class="col-span-2 text-center">總局數 / 大贏家</div>
-            <div class="col-span-2 text-right">耗卡數</div>
+            <div class="col-span-2 text-center">局數 / 大贏家</div>
+            <div class="col-span-2 text-right">耗卡</div>
           </div>
-          <div id="ranking-list-body" class="flex-1 min-h-0 overflow-y-auto scroll-warm divide-y divide-[#dfd3b8] text-xs text-[#2b2218]"></div>
-          <div id="ranking-my-sticky" class="grid grid-cols-12 px-3 py-2.5 bg-[#ffe9a8] border-t-2 border-[#d49b35] text-xs font-black text-[#4a2600] shrink-0 items-center"></div>
+          <div id="ranking-list-body" class="flex-1 min-h-0 overflow-y-auto lux-scroll divide-y divide-[#E7E2D8] text-xs"></div>
+          <div id="ranking-my-sticky" class="grid grid-cols-12 px-3 py-2.5 bg-[#F6F0E0] border-t border-[#C5A059] text-xs font-black text-[#1E1C1A] shrink-0 items-center"></div>
         </div>
 
-        <!-- 頁籤 4：切換公會 -->
-        <div id="club-tab-switch" class="hidden w-full h-full flex-col gap-3 overflow-y-auto scroll-warm pr-1">
-          <div class="flex items-center gap-2 bg-[#faf5e8] border-2 border-[#2e5945] p-2.5 rounded-xl shrink-0">
-            <input id="join-club-input" type="text" placeholder="輸入 6 位數公會 ID 申請加入..." class="bg-white border border-[#b5a484] rounded-lg px-3 py-1.5 text-xs font-bold text-[#2b2218] flex-1" />
-            <button onclick="applyJoinClub()" class="btn-3d btn-sky px-4 py-1.5 rounded-lg text-xs">申請加入</button>
+        <!-- Tab 4: Switch Club -->
+        <div id="club-tab-switch" class="hidden w-full h-full flex-col gap-3 overflow-y-auto lux-scroll pr-1">
+          <div class="flex items-center gap-2 bg-[#FCFBF7] border border-[#C5A059]/60 p-2.5 rounded-xl shrink-0">
+            <input id="join-club-input" type="text" placeholder="輸入 6 位數公會 ID 申請加入..." class="bg-[#F6F3EC] border border-[#C5A059]/50 rounded-lg px-3 py-1.5 text-xs flex-1" />
+            <button onclick="applyJoinClub()" class="btn-lux btn-emerald-vip px-4 py-1.5 rounded-lg text-xs">申請加入</button>
           </div>
-          <div id="club-switch-list" class="grid grid-cols-1 sm:grid-cols-3 gap-3"></div>
+          <div id="club-switch-list" class="grid grid-cols-1 sm:grid-cols-3 gap-3.5"></div>
         </div>
 
       </div>
 
-      <!-- 底部翡翠綠四大頁籤 (選中亮琥珀金 #e8b339) -->
-      <footer class="h-12 shrink-0 grid grid-cols-4 bg-[#124a38] border-t-2 border-[#5cb07c] text-xs font-black">
-        <button onclick="switchClubTab('rooms')" id="tab-btn-rooms" class="club-tab-btn flex items-center justify-center">房間</button>
-        <button onclick="switchClubTab('records')" id="tab-btn-records" class="club-tab-btn flex items-center justify-center">戰績</button>
-        <button onclick="switchClubTab('ranking')" id="tab-btn-ranking" class="club-tab-btn flex items-center justify-center">排行</button>
-        <button onclick="switchClubTab('switch')" id="tab-btn-switch" class="club-tab-btn flex items-center justify-center">切換公會</button>
+      <!-- Bottom 4 Tabs -->
+      <footer class="h-12 shrink-0 grid grid-cols-4 bg-[#FCFBF7] border-t border-[#C5A059]/55 text-xs font-bold">
+        <button onclick="switchClubTab('rooms')" id="tab-btn-rooms" class="club-tab-btn flex items-center justify-center transition"></button>
+        <button onclick="switchClubTab('records')" id="tab-btn-records" class="club-tab-btn flex items-center justify-center transition"></button>
+        <button onclick="switchClubTab('ranking')" id="tab-btn-ranking" class="club-tab-btn flex items-center justify-center transition"></button>
+        <button onclick="switchClubTab('switch')" id="tab-btn-switch" class="club-tab-btn flex items-center justify-center transition"></button>
       </footer>
     </section>
 
     <!-- ========================================================================
-         畫面 4：6 人搶莊妞妞實戰牌桌 (TABLE VIEW)
+         SCREEN 4: 6-PLAYER VIP NIU NIU TABLE
          ======================================================================== -->
-    <section id="screen-table" class="hidden relative w-full h-full table-room-bg flex-col overflow-hidden">
-      <!-- 頂部資訊列 -->
-      <div class="h-11 shrink-0 px-3 bg-[#102d22]/90 border-b border-[#e6be6a]/50 flex items-center justify-between gap-2 z-30">
-        <div class="flex items-center gap-2 text-xs text-white font-bold">
-          <span class="px-2.5 py-0.5 rounded-lg bg-[#1e4d3a] border border-[#62db83]/50 text-[#ffe270] font-black" id="hud-room-id">#80521</span>
-          <span id="hud-round" class="font-black">第 1/8 局</span>
-          <span class="hidden sm:inline text-[#a7f3d0]" id="hud-rule-badge">搶莊(七升) · 底注100</span>
+    <section id="screen-table" class="hidden relative w-full h-full vip-room-backdrop flex-col overflow-hidden">
+      <!-- Top HUD -->
+      <div class="h-11 shrink-0 px-3 sm:px-5 bg-[#1A1512]/90 border-b border-[#C5A059]/35 flex items-center justify-between gap-2 z-30">
+        <div class="flex items-center gap-2.5 text-xs text-[#F6F3EC]">
+          <span class="px-2.5 py-0.5 rounded bg-[#2B1810] border border-[#C5A059]/70 text-[#E2C27D] font-bold" id="hud-room-id">#66081</span>
+          <span id="hud-round" class="font-bold">第 1 / 8 局</span>
+          <span class="hidden sm:inline text-[#C5A059]" id="hud-rule-badge">搶莊·七升 · 底注 100</span>
         </div>
 
         <div class="flex items-center gap-1.5">
-          <button onclick="openModal('modal-table-rules')" class="btn-3d btn-sky w-7 h-7 rounded-lg text-xs flex items-center justify-center">?</button>
-          <button onclick="toggleSound()" class="sound-btn btn-3d btn-sky w-7 h-7 rounded-lg flex items-center justify-center"></button>
-          <button onclick="triggerEarlySettlement()" class="btn-3d btn-orange px-2.5 py-1 rounded-lg text-[11px]">提早結算</button>
-          <button onclick="leaveTableToClub()" class="btn-3d btn-red px-2.5 py-1 rounded-lg text-[11px]">離開房間</button>
+          <button onclick="openModal('modal-table-rules')" class="btn-lux btn-charcoal-vip px-2.5 py-1 rounded text-[11px]">規則</button>
+          <button onclick="toggleSound()" class="sound-btn btn-lux btn-charcoal-vip w-7 h-7 rounded flex items-center justify-center"></button>
+          <button onclick="triggerEarlySettlement()" class="btn-lux btn-gold-vip px-2.5 py-1 rounded text-[11px]">提早結算</button>
+          <button onclick="leaveTableToClub()" class="btn-lux btn-burgundy-vip px-2.5 py-1 rounded text-[11px]">返回大廳</button>
         </div>
       </div>
 
-      <!-- 主橢圓牌桌區 -->
-      <div class="flex-1 min-h-0 relative flex items-center justify-center px-3 sm:px-7 py-2">
-        <div class="table-mahogany-rim w-full h-full max-w-[1220px] rounded-[95px] lg:rounded-[145px] p-2.5 sm:p-3.5 flex items-center justify-center relative">
-          <div class="table-felt-bright w-full h-full rounded-[82px] lg:rounded-[130px] relative overflow-visible">
+      <!-- Main Oval Walnut & Emerald Table -->
+      <div class="flex-1 min-h-0 relative flex items-center justify-center px-3 sm:px-8 py-2.5">
+        <div class="vip-table-rail w-full h-full max-w-[1240px] rounded-[96px] lg:rounded-[150px] p-3 sm:p-4 flex items-center justify-center">
+          <div class="vip-emerald-felt w-full h-full rounded-[82px] lg:rounded-[132px] relative overflow-visible">
 
-            <!-- 桌面中央浮水印 -->
-            <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none opacity-20">
-              <div class="text-[#ffe270] font-black text-2xl lg:text-4xl tracking-[0.35em]">雞槌娛樂</div>
-              <div class="text-white text-[10px] tracking-[0.35em] font-bold mt-0.5">經典 6 人搶莊妞妞</div>
+            <!-- Subtle Felt Geometric Watermark -->
+            <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none opacity-[0.12]">
+              <div class="font-serif-lux text-[#E2C27D] font-black text-2xl lg:text-4xl tracking-[0.42em] pl-[0.42em]">雞槌娛樂</div>
+              <div class="text-[#F6F3EC] text-[10px] tracking-[0.35em] mt-1">MACAU GRAND VIP SALON</div>
             </div>
 
-            <!-- 中央階段提示與算牛橫條 -->
-            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-30 flex flex-col items-center gap-1.5 pointer-events-none">
-              <div class="px-4 py-1.5 rounded-full bg-[#faf5e8] border-2 border-[#2e5945] shadow-lg flex items-center gap-2">
-                <span id="table-phase-text" class="text-xs sm:text-sm font-black text-[#2b2218] whitespace-nowrap">準備開局...</span>
-                <span id="table-timer" class="hidden w-6 h-6 rounded-full bg-[#e03838] text-white font-black text-xs flex items-center justify-center shadow">5</span>
+            <!-- Center Table Card Shoe / Deck Stack & Phase Banner -->
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-30 flex flex-col items-center gap-2 pointer-events-none">
+              <!-- Center Card Deck Stack -->
+              <div id="center-deck" class="deck-stack lux-card-back flex items-center justify-center">
+                <div class="w-5 h-5 opacity-80" data-svg="bullCrest"></div>
               </div>
-              <div id="niu-calc-bar" class="hidden px-4 py-1 rounded-full bg-[#faf5e8] border-2 border-[#d49b35] text-xs font-black text-[#4a2600] shadow-lg whitespace-nowrap"></div>
+
+              <!-- Phase & Countdown Pill -->
+              <div class="px-4 py-1 rounded-full bg-[#1A1512]/90 border border-[#C5A059] shadow-lg flex items-center gap-2">
+                <span id="table-phase-text" class="text-xs font-bold text-[#FCFBF7] tracking-wide whitespace-nowrap">準備開局...</span>
+                <span id="table-timer" class="hidden w-5 h-5 rounded-full bg-[#7A1C24] border border-[#E2C27D] text-[#FCFBF7] font-black text-[11px] flex items-center justify-center">6</span>
+              </div>
+
+              <!-- Live Niu 3-Slot Calculator Bar -->
+              <div id="niu-calc-bar" class="hidden px-4 py-1 rounded-full bg-[#FCFBF7] border border-[#C5A059] text-xs font-bold text-[#1E1C1A] shadow-lg whitespace-nowrap"></div>
             </div>
 
-            <!-- 6 個座位容器 -->
-            <div id="seat-0" class="absolute bottom-1.5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-3"></div>
-            <div id="seat-1" class="absolute bottom-[20%] left-2 sm:left-4 z-20 flex items-center gap-2"></div>
-            <div id="seat-2" class="absolute top-[15%] left-3 sm:left-8 z-20 flex items-center gap-2"></div>
-            <div id="seat-3" class="absolute top-1.5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2"></div>
-            <div id="seat-4" class="absolute top-[15%] right-3 sm:right-8 z-20 flex flex-row-reverse items-center gap-2"></div>
-            <div id="seat-5" class="absolute bottom-[20%] right-2 sm:right-4 z-20 flex flex-row-reverse items-center gap-2"></div>
+            <!-- 6 Seats: 0 Bottom Center, 1 Bottom Right, 2 Top Right, 3 Top Center, 4 Top Left, 5 Bottom Left -->
+            <div id="seat-0" class="absolute bottom-2 left-1/2 -translate-x-1/2 z-20 flex items-center gap-3.5"></div>
+            <div id="seat-1" class="absolute bottom-[20%] right-2 sm:right-5 z-20 flex flex-row-reverse items-center gap-2.5"></div>
+            <div id="seat-2" class="absolute top-[15%] right-3 sm:right-8 z-20 flex flex-row-reverse items-center gap-2.5"></div>
+            <div id="seat-3" class="absolute top-2 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2.5"></div>
+            <div id="seat-4" class="absolute top-[15%] left-3 sm:left-8 z-20 flex items-center gap-2.5"></div>
+            <div id="seat-5" class="absolute bottom-[20%] left-2 sm:left-5 z-20 flex items-center gap-2.5"></div>
 
           </div>
         </div>
       </div>
 
-      <!-- 底部操作列 -->
-      <div class="h-14 shrink-0 px-4 bg-[#102d22]/95 border-t border-[#e6be6a]/50 flex items-center justify-center z-30">
-        <div id="table-controls" class="w-full max-w-2xl flex items-center justify-center gap-2.5"></div>
+      <!-- Dedicated Non-Overlapping Action Bar -->
+      <div class="h-14 shrink-0 px-4 bg-[#1A1512]/95 border-t border-[#C5A059]/35 flex items-center justify-center z-30">
+        <div id="table-controls" class="w-full max-w-2xl flex items-center justify-center gap-3"></div>
       </div>
     </section>
 
     <!-- ========================================================================
-         溫潤米白羊皮紙風格彈窗 (ALL MODALS)
+         LUXURY MODALS
          ======================================================================== -->
 
-    <!-- 1. 房卡商城 Modal -->
-    <div id="modal-shop" class="hidden fixed inset-0 z-50 bg-black/55 flex items-center justify-center p-4">
-      <div class="parchment-modal rounded-2xl w-full max-w-lg relative">
-        <button onclick="closeModal('modal-shop')" class="btn-close-green absolute -top-3.5 -right-3.5">✕</button>
-        <div class="parchment-header rounded-t-xl px-5 py-2.5 text-center text-base font-black">房卡商城</div>
-        <div class="p-4 grid grid-cols-3 gap-3">
-          <div onclick="buyRoomCards(20, 100)" class="cursor-pointer bg-white rounded-xl p-3 border-2 border-[#d8caa8] hover:border-[#f27c1e] text-center shadow-sm transition">
-            <div class="w-11 h-11 mx-auto my-1" data-svg="houseCard"></div>
-            <div class="text-sm font-black text-[#2b2218]">房卡 x20</div>
-            <div class="mt-2 btn-3d btn-sky py-1 rounded-lg text-xs">NT$ 100</div>
+    <!-- 1. Room Card Shop Modal -->
+    <div id="modal-shop" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-[2px] flex items-center justify-center p-4">
+      <div class="lux-modal rounded-2xl w-full max-w-lg overflow-hidden">
+        <div class="px-5 py-3 bg-[#0E4B39] border-b border-[#C5A059] flex items-center justify-between text-[#FCFBF7]">
+          <span class="font-serif-lux font-bold tracking-widest">房卡商城</span>
+          <button onclick="closeModal('modal-shop')" class="text-[#E2C27D] hover:text-white font-bold text-sm">✕</button>
+        </div>
+        <div class="p-5 grid grid-cols-3 gap-3.5">
+          <div onclick="buyRoomCards(20, 100)" class="cursor-pointer bg-white rounded-xl p-3.5 border border-[#C5A059]/50 hover:border-[#0E4B39] text-center shadow-sm transition">
+            <div class="w-10 h-10 mx-auto my-1" data-svg="houseCard"></div>
+            <div class="text-sm font-bold text-[#1E1C1A] mt-1">房卡 x20</div>
+            <div class="mt-2.5 btn-lux btn-emerald-vip py-1 rounded text-xs">NT$ 100</div>
           </div>
-          <div onclick="buyRoomCards(50, 230)" class="cursor-pointer bg-white rounded-xl p-3 border-2 border-[#d8caa8] hover:border-[#f27c1e] text-center shadow-sm transition">
-            <div class="w-11 h-11 mx-auto my-1" data-svg="houseCard"></div>
-            <div class="text-sm font-black text-[#2b2218]">房卡 x50</div>
-            <div class="mt-2 btn-3d btn-sky py-1 rounded-lg text-xs">NT$ 230</div>
+          <div onclick="buyRoomCards(50, 230)" class="cursor-pointer bg-white rounded-xl p-3.5 border border-[#C5A059]/50 hover:border-[#0E4B39] text-center shadow-sm transition">
+            <div class="w-10 h-10 mx-auto my-1" data-svg="houseCard"></div>
+            <div class="text-sm font-bold text-[#1E1C1A] mt-1">房卡 x50</div>
+            <div class="mt-2.5 btn-lux btn-emerald-vip py-1 rounded text-xs">NT$ 230</div>
           </div>
-          <div onclick="buyRoomCards(210, 1050)" class="cursor-pointer bg-white rounded-xl p-3 border-2 border-[#f5b423] hover:border-[#f27c1e] text-center shadow-sm transition">
-            <div class="w-11 h-11 mx-auto my-1" data-svg="houseCard"></div>
-            <div class="text-sm font-black text-[#b86b08]">房卡 x210</div>
-            <div class="mt-2 btn-3d btn-orange py-1 rounded-lg text-xs">NT$ 1,050</div>
+          <div onclick="buyRoomCards(210, 1050)" class="cursor-pointer bg-white rounded-xl p-3.5 border-2 border-[#C5A059] text-center shadow-sm transition">
+            <div class="w-10 h-10 mx-auto my-1" data-svg="houseCard"></div>
+            <div class="text-sm font-bold text-[#8E6D32] mt-1">房卡 x210</div>
+            <div class="mt-2.5 btn-lux btn-gold-vip py-1 rounded text-xs">NT$ 1,050</div>
           </div>
         </div>
-        <div class="px-4 pb-3 text-[11px] text-[#6b5b45] text-center font-bold">
-          * 模擬 App Store / Google Play 虛擬房卡內購，僅供開房娛樂使用，無現金兌現。
-        </div>
-      </div>
-    </div>
-
-    <!-- 2. 設定 Modal -->
-    <div id="modal-settings" class="hidden fixed inset-0 z-50 bg-black/55 flex items-center justify-center p-4">
-      <div class="parchment-modal rounded-2xl w-full max-w-sm relative">
-        <button onclick="closeModal('modal-settings')" class="btn-close-green absolute -top-3.5 -right-3.5">✕</button>
-        <div class="parchment-header rounded-t-xl px-5 py-2.5 text-center text-base font-black">系統設定</div>
-        <div class="p-4 space-y-3 text-xs font-bold">
-          <div class="flex items-center justify-between bg-white p-3 rounded-xl border border-[#d8caa8]">
-            <span>遊戲音效</span>
-            <button onclick="toggleSound()" id="settings-sound-label" class="btn-3d btn-emerald px-4 py-1 rounded-lg text-xs">開啟中</button>
-          </div>
-          <div class="flex items-center justify-between bg-white p-3 rounded-xl border border-[#d8caa8]">
-            <span>目前帳號</span>
-            <span class="text-[#2e5945] font-black">雞槌戰神 (682419)</span>
-          </div>
-          <button onclick="logoutApp()" class="btn-3d btn-red w-full py-2 rounded-xl text-xs">登出帳號</button>
+        <div class="px-5 pb-4 text-[11px] text-[#6B6359] text-center">
+          模擬 App Store / Google Play 虛擬房卡內購，僅供俱樂部開房消耗，無任何現金兌換功能。
         </div>
       </div>
     </div>
 
-    <!-- 3. 客服中心 Modal -->
-    <div id="modal-support" class="hidden fixed inset-0 z-50 bg-black/55 flex items-center justify-center p-4">
-      <div class="parchment-modal rounded-2xl w-full max-w-md relative">
-        <button onclick="closeModal('modal-support')" class="btn-close-green absolute -top-3.5 -right-3.5">✕</button>
-        <div class="parchment-header rounded-t-xl px-5 py-2.5 text-center text-base font-black">問題回報 / 客服中心</div>
-        <div class="p-4 space-y-2.5 text-xs font-bold">
-          <input id="sup-line" type="text" placeholder="請輸入您的 LINE ID" class="w-full bg-white border border-[#b5a484] rounded-lg px-3 py-2" />
-          <textarea id="sup-msg" rows="3" placeholder="請描述您遇到的問題..." class="w-full bg-white border border-[#b5a484] rounded-lg px-3 py-2"></textarea>
-          <div class="flex justify-center pt-1">
-            <button onclick="submitSupport()" class="btn-3d btn-sky px-8 py-2 rounded-xl text-xs">送出回報</button>
+    <!-- 2. Settings Modal -->
+    <div id="modal-settings" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-[2px] flex items-center justify-center p-4">
+      <div class="lux-modal rounded-2xl w-full max-w-sm overflow-hidden">
+        <div class="px-5 py-3 bg-[#0E4B39] border-b border-[#C5A059] flex items-center justify-between text-[#FCFBF7]">
+          <span class="font-serif-lux font-bold tracking-widest">系統設定</span>
+          <button onclick="closeModal('modal-settings')" class="text-[#E2C27D] hover:text-white font-bold text-sm">✕</button>
+        </div>
+        <div class="p-5 space-y-3 text-xs">
+          <div class="flex items-center justify-between bg-white p-3 rounded-lg border border-[#E7E2D8]">
+            <span class="font-bold">荷官音效</span>
+            <button onclick="toggleSound()" id="settings-sound-label" class="btn-lux btn-emerald-vip px-4 py-1 rounded text-xs">開啟中</button>
+          </div>
+          <div class="flex items-center justify-between bg-white p-3 rounded-lg border border-[#E7E2D8]">
+            <span class="font-bold">目前會員</span>
+            <span class="font-bold text-[#0E4B39]">陳志豪 (880168)</span>
+          </div>
+          <button onclick="logoutApp()" class="btn-lux btn-burgundy-vip w-full py-2 rounded-lg text-xs mt-1">登出帳號</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Support Modal -->
+    <div id="modal-support" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-[2px] flex items-center justify-center p-4">
+      <div class="lux-modal rounded-2xl w-full max-w-md overflow-hidden">
+        <div class="px-5 py-3 bg-[#0E4B39] border-b border-[#C5A059] flex items-center justify-between text-[#FCFBF7]">
+          <span class="font-serif-lux font-bold tracking-widest">VIP 客服中心</span>
+          <button onclick="closeModal('modal-support')" class="text-[#E2C27D] hover:text-white font-bold text-sm">✕</button>
+        </div>
+        <div class="p-5 space-y-3 text-xs">
+          <input id="sup-line" type="text" placeholder="請輸入您的聯絡 LINE ID" class="w-full bg-white border border-[#C5A059]/60 rounded-lg px-3 py-2" />
+          <textarea id="sup-msg" rows="3" placeholder="請輸入您的意見或問題描述..." class="w-full bg-white border border-[#C5A059]/60 rounded-lg px-3 py-2"></textarea>
+          <div class="flex justify-end">
+            <button onclick="submitSupport()" class="btn-lux btn-gold-vip px-6 py-2 rounded-lg text-xs">送出回報</button>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- 4. 公會資訊 Modal -->
-    <div id="modal-club-info" class="hidden fixed inset-0 z-50 bg-black/55 flex items-center justify-center p-4">
-      <div class="parchment-modal rounded-2xl w-full max-w-md relative">
-        <button onclick="closeModal('modal-club-info')" class="btn-close-green absolute -top-3.5 -right-3.5">✕</button>
-        <div class="parchment-header rounded-t-xl px-5 py-2.5 text-center text-base font-black">公會資訊</div>
-        <div id="club-info-body" class="p-4 space-y-2.5 text-xs font-bold"></div>
+    <!-- 4. Club Info Modal -->
+    <div id="modal-club-info" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-[2px] flex items-center justify-center p-4">
+      <div class="lux-modal rounded-2xl w-full max-w-md overflow-hidden">
+        <div class="px-5 py-3 bg-[#0E4B39] border-b border-[#C5A059] flex items-center justify-between text-[#FCFBF7]">
+          <span class="font-serif-lux font-bold tracking-widest">俱樂部資訊</span>
+          <button onclick="closeModal('modal-club-info')" class="text-[#E2C27D] hover:text-white font-bold text-sm">✕</button>
+        </div>
+        <div id="club-info-body" class="p-5 space-y-3 text-xs"></div>
       </div>
     </div>
 
-    <!-- 5. 創建遊戲房 Modal -->
-    <div id="modal-create-room" class="hidden fixed inset-0 z-50 bg-black/55 flex items-center justify-center p-4">
-      <div class="parchment-modal rounded-2xl w-full max-w-lg relative">
-        <button onclick="closeModal('modal-create-room')" class="btn-close-green absolute -top-3.5 -right-3.5">✕</button>
-        <div class="parchment-header rounded-t-xl px-5 py-2.5 text-center text-base font-black">創建遊戲房</div>
-        <div class="p-4 space-y-3 text-xs font-bold">
-          <div class="flex items-center justify-between bg-white px-3.5 py-2 rounded-xl border border-[#d8caa8]">
-            <span>籌碼底注</span>
-            <select id="cr-base-bet" class="bg-[#faf5e8] border-2 border-[#2e5945] rounded-lg px-3 py-1 font-black text-[#2e5945]">
+    <!-- 5. Create Room Modal -->
+    <div id="modal-create-room" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-[2px] flex items-center justify-center p-4">
+      <div class="lux-modal rounded-2xl w-full max-w-lg overflow-hidden">
+        <div class="px-5 py-3 bg-[#0E4B39] border-b border-[#C5A059] flex items-center justify-between text-[#FCFBF7]">
+          <span class="font-serif-lux font-bold tracking-widest">創建私人牌局</span>
+          <button onclick="closeModal('modal-create-room')" class="text-[#E2C27D] hover:text-white font-bold text-sm">✕</button>
+        </div>
+        <div class="p-5 space-y-3 text-xs">
+          <div class="flex items-center justify-between bg-white px-4 py-2.5 rounded-lg border border-[#E7E2D8]">
+            <span class="font-bold">籌碼底注</span>
+            <select id="cr-base-bet" class="bg-[#F6F3EC] border border-[#C5A059] rounded px-3 py-1 font-bold text-[#0E4B39]">
               <option value="20">20</option>
               <option value="30">30</option>
               <option value="50">50</option>
@@ -745,196 +789,180 @@
               <option value="200">200</option>
             </select>
           </div>
-          <div class="flex items-center justify-between bg-white px-3.5 py-2 rounded-xl border border-[#d8caa8]">
-            <span>局數</span>
-            <div class="flex items-center gap-4">
-              <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="cr-rounds" value="5" onchange="updateCreateCost()" class="chk-orange" /> 5局</label>
-              <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="cr-rounds" value="8" checked onchange="updateCreateCost()" class="chk-orange" /> 8局</label>
-              <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="cr-rounds" value="12" onchange="updateCreateCost()" class="chk-orange" /> 12局</label>
+          <div class="flex items-center justify-between bg-white px-4 py-2.5 rounded-lg border border-[#E7E2D8]">
+            <span class="font-bold">局數與扣卡</span>
+            <div class="flex items-center gap-4 font-medium">
+              <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="cr-rounds" value="5" onchange="updateCreateCost()" class="lux-check" /> 5局</label>
+              <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="cr-rounds" value="8" checked onchange="updateCreateCost()" class="lux-check" /> 8局</label>
+              <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="cr-rounds" value="12" onchange="updateCreateCost()" class="lux-check" /> 12局</label>
             </div>
           </div>
-          <div class="flex items-center justify-between bg-white px-3.5 py-2 rounded-xl border border-[#d8caa8]">
-            <span>玩法</span>
-            <div class="flex items-center gap-4">
-              <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="cr-mode" value="normal" class="chk-orange" /> 一般</label>
-              <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="cr-mode" value="rob" checked class="chk-orange" /> 搶莊</label>
-              <label class="flex items-center gap-1.5 cursor-pointer text-[#b85000]"><input id="cr-qisheng" type="checkbox" checked class="chk-orange" /> 七升</label>
+          <div class="flex items-center justify-between bg-white px-4 py-2.5 rounded-lg border border-[#E7E2D8]">
+            <span class="font-bold">玩法模式</span>
+            <div class="flex items-center gap-4 font-medium">
+              <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="cr-mode" value="rob" checked class="lux-check" /> 搶莊</label>
+              <label class="flex items-center gap-1.5 cursor-pointer"><input type="radio" name="cr-mode" value="normal" class="lux-check" /> 一般</label>
+              <label class="flex items-center gap-1.5 cursor-pointer font-bold text-[#7A1C24]"><input id="cr-qisheng" type="checkbox" checked class="lux-check" /> 七升規則</label>
             </div>
           </div>
-          <div class="flex items-center justify-between bg-white px-3.5 py-2 rounded-xl border border-[#d8caa8]">
-            <label class="flex items-center gap-2 cursor-pointer">
-              <input id="cr-club-pay" type="checkbox" checked class="chk-orange" />
+          <div class="flex items-center justify-between bg-white px-4 py-2.5 rounded-lg border border-[#E7E2D8]">
+            <label class="flex items-center gap-2 cursor-pointer font-bold">
+              <input id="cr-club-pay" type="checkbox" checked class="lux-check" />
               <span>公會扣卡</span>
             </label>
-            <div class="flex items-center gap-1.5 text-[#b85000] font-black">
+            <div class="flex items-center gap-1.5 font-bold text-[#8E6D32]">
               <span>消耗</span>
               <span class="w-4 h-4 inline-flex" data-svg="houseCard"></span>
               <span id="cr-cost-label">X 8</span>
             </div>
           </div>
-          <label class="flex items-center gap-2 bg-white px-3.5 py-2 rounded-xl border border-[#d8caa8] cursor-pointer">
-            <input id="cr-manual-ready" type="checkbox" class="chk-orange" />
+          <label class="flex items-center gap-2 bg-white px-4 py-2.5 rounded-lg border border-[#E7E2D8] cursor-pointer font-bold">
+            <input id="cr-manual-ready" type="checkbox" class="lux-check" />
             <span>手動準備開始</span>
           </label>
           <div class="flex justify-center pt-1">
-            <button onclick="confirmCreateRoom()" class="btn-3d btn-sky px-10 py-2 rounded-xl text-sm">確認</button>
+            <button onclick="confirmCreateRoom()" class="btn-lux btn-gold-vip px-10 py-2 rounded-lg text-sm">確認開房</button>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- 6. 確認進入房號 Modal -->
-    <div id="modal-join-confirm" class="hidden fixed inset-0 z-50 bg-black/55 flex items-center justify-center p-4">
-      <div class="parchment-modal rounded-2xl w-full max-w-sm relative text-center">
-        <button onclick="closeModal('modal-join-confirm')" class="btn-close-green absolute -top-3.5 -right-3.5">✕</button>
-        <div class="parchment-header rounded-t-xl px-5 py-2.5 text-base font-black">確認進入房間</div>
-        <div id="join-confirm-body" class="p-5 space-y-2 text-xs font-bold"></div>
-        <div class="pb-4 flex justify-center gap-3">
-          <button onclick="closeModal('modal-join-confirm')" class="btn-3d btn-slate px-6 py-1.5 rounded-xl text-xs">取消</button>
-          <button onclick="executeJoinRoom()" class="btn-3d btn-sky px-7 py-1.5 rounded-xl text-xs">確認</button>
+    <!-- 6. Confirm Join Room Modal -->
+    <div id="modal-join-confirm" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-[2px] flex items-center justify-center p-4">
+      <div class="lux-modal rounded-2xl w-full max-w-sm overflow-hidden text-center">
+        <div class="px-5 py-3 bg-[#0E4B39] border-b border-[#C5A059] flex items-center justify-between text-[#FCFBF7]">
+          <span class="font-serif-lux font-bold tracking-widest">確認進入房間</span>
+          <button onclick="closeModal('modal-join-confirm')" class="text-[#E2C27D] hover:text-white font-bold text-sm">✕</button>
+        </div>
+        <div id="join-confirm-body" class="p-5 space-y-2 text-xs"></div>
+        <div class="pb-5 flex justify-center gap-3">
+          <button onclick="closeModal('modal-join-confirm')" class="btn-lux btn-ivory-vip px-6 py-1.5 rounded-lg text-xs">取消</button>
+          <button onclick="executeJoinRoom()" class="btn-lux btn-gold-vip px-7 py-1.5 rounded-lg text-xs">確認入座</button>
         </div>
       </div>
     </div>
 
-    <!-- 7. 玩法規則 Modal -->
-    <div id="modal-table-rules" class="hidden fixed inset-0 z-50 bg-black/55 flex items-center justify-center p-4">
-      <div class="parchment-modal rounded-2xl w-full max-w-lg relative">
-        <button onclick="closeModal('modal-table-rules')" class="btn-close-green absolute -top-3.5 -right-3.5">✕</button>
-        <div class="parchment-header rounded-t-xl px-5 py-2.5 text-center text-base font-black">妞妞牌型與倍率表</div>
-        <div class="p-4 grid grid-cols-2 gap-3 text-xs font-bold">
-          <div class="bg-white p-3 rounded-xl border border-[#d8caa8]">
-            <h4 class="text-sm font-black text-[#2e5945] mb-2 border-b pb-1">一般倍率</h4>
-            <ul class="space-y-1">
-              <li class="flex justify-between"><span>五小牛</span><b>6倍</b></li>
-              <li class="flex justify-between"><span>炸彈</span><b>5倍</b></li>
-              <li class="flex justify-between"><span>五花牛</span><b>4倍</b></li>
-              <li class="flex justify-between"><span>妞妞</span><b>3倍</b></li>
-              <li class="flex justify-between"><span>牛七 ～ 牛九</span><b>2倍</b></li>
-              <li class="flex justify-between"><span>牛一 ～ 牛六 / 無牛</span><b>1倍</b></li>
-            </ul>
+    <!-- 7. Rules Modal -->
+    <div id="modal-table-rules" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-[2px] flex items-center justify-center p-4">
+      <div class="lux-modal rounded-2xl w-full max-w-lg overflow-hidden">
+        <div class="px-5 py-3 bg-[#0E4B39] border-b border-[#C5A059] flex items-center justify-between text-[#FCFBF7]">
+          <span class="font-serif-lux font-bold tracking-widest">極速妞妞規則與倍率</span>
+          <button onclick="closeModal('modal-table-rules')" class="text-[#E2C27D] hover:text-white font-bold text-sm">✕</button>
+        </div>
+        <div class="p-5 space-y-3 text-xs">
+          <div class="bg-white p-3 rounded-lg border border-[#C5A059]/60 text-[#3F3A35] leading-relaxed">
+            <b class="text-[#0E4B39]">極速定莊流程：</b>發 4 張牌後選擇「不搶 / 搶莊」，定莊完成後<b>立即補發第 5 張牌</b>（無下倍數階段）。結算公式：<b class="text-[#7A1C24]">房間底注 × 贏家牌型倍率</b>。
           </div>
-          <div class="bg-white p-3 rounded-xl border-2 border-[#f27c1e]">
-            <h4 class="text-sm font-black text-[#d15b08] mb-2 border-b pb-1">七升倍率 (熱門)</h4>
-            <ul class="space-y-1">
-              <li class="flex justify-between"><span>五小牛</span><b class="text-[#e03838]">8倍</b></li>
-              <li class="flex justify-between"><span>炸彈</span><b class="text-[#e03838]">7倍</b></li>
-              <li class="flex justify-between"><span>五花牛</span><b class="text-[#d15b08]">6倍</b></li>
-              <li class="flex justify-between"><span>妞妞</span><b class="text-[#d15b08]">5倍</b></li>
-              <li class="flex justify-between"><span>牛九 / 牛八 / 牛七</span><b class="text-[#198245]">4 / 3 / 2倍</b></li>
-              <li class="flex justify-between"><span>牛一 ～ 牛六 / 無牛</span><b>1倍</b></li>
-            </ul>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="bg-white p-3 rounded-lg border border-[#E7E2D8]">
+              <h4 class="font-bold text-[#0E4B39] mb-1.5 border-b pb-1">一般倍率</h4>
+              <ul class="space-y-1">
+                <li class="flex justify-between"><span>五小牛</span><b>8倍</b></li>
+                <li class="flex justify-between"><span>炸彈</span><b>6倍</b></li>
+                <li class="flex justify-between"><span>五花牛</span><b>5倍</b></li>
+                <li class="flex justify-between"><span>妞妞</span><b>3倍</b></li>
+                <li class="flex justify-between"><span>牛七 ～ 牛九</span><b>2倍</b></li>
+                <li class="flex justify-between"><span>牛一 ～ 牛六 / 無牛</span><b>1倍</b></li>
+              </ul>
+            </div>
+            <div class="bg-white p-3 rounded-lg border border-[#C5A059]">
+              <h4 class="font-bold text-[#7A1C24] mb-1.5 border-b pb-1">七升倍率</h4>
+              <ul class="space-y-1">
+                <li class="flex justify-between"><span>五小牛</span><b class="text-[#7A1C24]">8倍</b></li>
+                <li class="flex justify-between"><span>炸彈</span><b class="text-[#7A1C24]">7倍</b></li>
+                <li class="flex justify-between"><span>五花牛</span><b class="text-[#8E6D32]">6倍</b></li>
+                <li class="flex justify-between"><span>妞妞</span><b class="text-[#8E6D32]">5倍</b></li>
+                <li class="flex justify-between"><span>牛九 / 牛八 / 牛七</span><b class="text-[#0E4B39]">4 / 3 / 2倍</b></li>
+                <li class="flex justify-between"><span>牛一 ～ 牛六 / 無牛</span><b>1倍</b></li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- 8. 大贏家總結算 Modal -->
-    <div id="modal-final-settlement" class="hidden fixed inset-0 z-50 bg-black/65 flex items-center justify-center p-4">
-      <div class="parchment-modal rounded-2xl w-full max-w-xl relative">
-        <div class="parchment-header rounded-t-xl px-5 py-2.5 flex justify-between items-center">
-          <span class="text-base font-black">牌局總結算</span>
-          <span id="fs-meta" class="text-xs text-[#ffe270] font-bold"></span>
+    <!-- 8. Grand Summary Modal -->
+    <div id="modal-final-settlement" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-[2px] flex items-center justify-center p-4">
+      <div class="lux-modal rounded-2xl w-full max-w-xl overflow-hidden">
+        <div class="px-5 py-3 bg-[#0E4B39] border-b border-[#C5A059] flex items-center justify-between text-[#FCFBF7]">
+          <span class="font-serif-lux font-bold tracking-widest">牌局總結算</span>
+          <span id="fs-meta" class="text-xs text-[#E2C27D]"></span>
         </div>
-        <div id="fs-grid" class="p-4 grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
+        <div id="fs-grid" class="p-5 grid grid-cols-2 sm:grid-cols-3 gap-3"></div>
         <div class="px-5 pb-4 flex items-center justify-between">
-          <span class="text-xs font-bold text-[#198245]">戰績與積分已自動寫入公會紀錄</span>
-          <button onclick="closeFinalSettlement()" class="btn-3d btn-sky px-7 py-2 rounded-xl text-xs">確認返回公會</button>
+          <span class="text-xs font-medium text-[#0E4B39]">戰績與積分已自動寫入俱樂部紀錄</span>
+          <button onclick="closeFinalSettlement()" class="btn-lux btn-gold-vip px-7 py-2 rounded-lg text-xs">返回俱樂部</button>
         </div>
       </div>
     </div>
 
-    <!-- 輕量提示 Toast -->
-    <div id="toast-box" class="hidden fixed top-14 left-1/2 -translate-x-1/2 z-[80] bg-[#faf5e8] text-[#2b2218] border-2 border-[#2e5945] px-5 py-1.5 rounded-full text-xs font-black shadow-xl whitespace-nowrap"></div>
+    <!-- Toast Notification -->
+    <div id="toast-box" class="hidden fixed top-14 left-1/2 -translate-x-1/2 z-[85] bg-[#1E1C1A] text-[#FCFBF7] border border-[#C5A059] px-5 py-1.5 rounded-full text-xs font-bold shadow-xl whitespace-nowrap"></div>
 
   </div>
 
   <script>
     /**
      * ============================================================================
-     * 1. 純手繪感商業級 Inline SVG 圖庫 (零 Emoji)
+     * 1. REFINED INLINE SVG LIBRARY (ZERO EMOJIS, ADULT VIP SALON)
      * ============================================================================
      */
     const SVGS = {
-      houseCard: `<svg viewBox="0 0 36 36" class="w-full h-full"><path d="M18 3 L33 15 L29 15 L29 31 L7 31 L7 15 L3 15 Z" fill="#f5b423" stroke="#7a4304" stroke-width="2.2" stroke-linejoin="round"/><rect x="13" y="19" width="10" height="12" rx="2" fill="#fff5cc" stroke="#7a4304" stroke-width="1.8"/><polygon points="18,9 19.6,12.5 23.4,13 20.6,15.5 21.3,19 18,17.2 14.7,19 15.4,15.5 12.6,13 16.4,12.5" fill="#e03838"/></svg>`,
-      benCoin: `<svg viewBox="0 0 36 36" class="w-full h-full"><circle cx="18" cy="18" r="16" fill="#f5b423" stroke="#8a4b04" stroke-width="2.2"/><circle cx="18" cy="18" r="12.5" fill="#ffe066" stroke="#b86b08" stroke-width="1.4"/><text x="18" y="23.5" text-anchor="middle" font-size="16" font-weight="900" fill="#7a3e00">本</text></svg>`,
-      trophyClub: `<svg viewBox="0 0 40 40" class="w-full h-full"><path d="M9 8 H31 V17 C31 24 26 28 20 29 C14 28 9 24 9 17 Z" fill="#ffd447" stroke="#854d0e" stroke-width="2.2"/><path d="M9 11 H4 C4 18 7 21 11 21 M31 11 H36 C36 18 33 21 29 21" fill="none" stroke="#f5b423" stroke-width="2.6" stroke-linecap="round"/><rect x="17" y="29" width="6" height="5" fill="#d68910" stroke="#854d0e" stroke-width="1.6"/><rect x="11" y="34" width="18" height="4" rx="2" fill="#f5b423" stroke="#854d0e" stroke-width="1.8"/><polygon points="20,12 21.8,16 26,16.5 22.8,19.3 23.7,23.5 20,21.3 16.3,23.5 17.2,19.3 14,16.5 18.2,16" fill="#fffbeb"/></svg>`,
-      gear: `<svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>`,
-      soundOn: `<svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>`,
-      soundOff: `<svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>`,
-      copy: `<svg viewBox="0 0 24 24" class="w-full h-full" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`,
-      exitDoor: `<svg viewBox="0 0 24 24" class="w-full h-full" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>`,
-      info: `<svg viewBox="0 0 24 24" class="w-full h-full" fill="currentColor"><circle cx="12" cy="12" r="10" fill="#ffe270"/><rect x="11" y="10" width="2.2" height="7" rx="1" fill="#173659"/><circle cx="12.1" cy="7.2" r="1.3" fill="#173659"/></svg>`,
-      search: `<svg viewBox="0 0 24 24" class="w-full h-full" fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>`,
-      history: `<svg viewBox="0 0 24 24" class="w-full h-full" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>`,
-      support: `<svg viewBox="0 0 24 24" class="w-full h-full" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>`,
-      shop: `<svg viewBox="0 0 24 24" class="w-full h-full" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>`,
-      // 三大遊戲卡片主視覺插畫 SVG
-      gameNiuniu: `<svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-md">
-        <!-- 撲克牌扇形背景 -->
-        <g transform="rotate(-14 45 70)"><rect x="14" y="28" width="38" height="54" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><text x="20" y="45" font-size="14" font-weight="900" fill="#1e293b">K</text><text x="20" y="57" font-size="12" fill="#1e293b">♠</text></g>
-        <g transform="rotate(14 80 70)"><rect x="68" y="28" width="38" height="54" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><text x="74" y="45" font-size="14" font-weight="900" fill="#dc2626">A</text><text x="74" y="57" font-size="12" fill="#dc2626">♥</text></g>
-        <!-- 牛仔金牛 -->
-        <path d="M36 42 C24 30, 32 18, 44 30" fill="#fef08a" stroke="#854d0e" stroke-width="2.5"/>
-        <path d="M84 42 C96 30, 88 18, 76 30" fill="#fef08a" stroke="#854d0e" stroke-width="2.5"/>
-        <ellipse cx="60" cy="64" rx="28" ry="26" fill="#e59a38" stroke="#78350f" stroke-width="2.5"/>
-        <!-- 牛仔帽 -->
-        <ellipse cx="60" cy="37" rx="34" ry="8" fill="#8a4b16" stroke="#4a2600" stroke-width="2"/>
-        <path d="M40 36 C42 18, 52 16, 60 22 C68 16, 78 18, 80 36 Z" fill="#a85d20" stroke="#4a2600" stroke-width="2"/>
-        <rect x="42" y="31" width="36" height="5" fill="#f5b423"/>
-        <!-- 眼睛與大鼻頭 -->
-        <circle cx="49" cy="57" r="4" fill="#1e293b"/><circle cx="71" cy="57" r="4" fill="#1e293b"/>
-        <circle cx="48" cy="55.5" r="1.4" fill="#fff"/><circle cx="70" cy="55.5" r="1.4" fill="#fff"/>
-        <ellipse cx="60" cy="75" rx="20" ry="13" fill="#ffd7a3" stroke="#9a5b25" stroke-width="2"/>
-        <circle cx="52" cy="74" r="3" fill="#78350f"/><circle cx="68" cy="74" r="3" fill="#78350f"/>
-        <!-- 紅領巾 -->
-        <polygon points="42,88 78,88 60,106" fill="#e03838" stroke="#7f1d1d" stroke-width="2"/>
+      bullCrest: `<svg viewBox="0 0 64 64" class="w-full h-full" fill="none">
+        <defs><linearGradient id="gBull" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F5DFAB"/><stop offset="50%" stop-color="#C5A059"/><stop offset="100%" stop-color="#8E6D32"/></linearGradient></defs>
+        <path d="M10 14 C12 26, 20 30, 26 28 L32 22 L38 28 C44 30, 52 26, 54 14 C48 21, 42 22, 36 18 L32 14 L28 18 C22 22, 16 21, 10 14 Z" fill="url(#gBull)"/>
+        <polygon points="32,24 46,34 40,52 32,58 24,52 18,34" fill="url(#gBull)" stroke="#24190A" stroke-width="1.2"/>
+        <polygon points="32,29 40,36 36,48 32,52 28,48 24,36" fill="#24190A" opacity="0.28"/>
+        <line x1="32" y1="24" x2="32" y2="58" stroke="#FFF4D4" stroke-width="1" opacity="0.6"/>
       </svg>`,
-      gameMahjong: `<svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-md">
-        <g transform="rotate(-12 40 65)">
-          <rect x="16" y="28" width="44" height="62" rx="7" fill="#198245" stroke="#0f542c" stroke-width="2"/>
-          <rect x="16" y="24" width="44" height="58" rx="7" fill="#fffdf5" stroke="#cbd5e1" stroke-width="2"/>
-          <text x="38" y="64" text-anchor="middle" font-size="30" font-weight="900" fill="#dc2626">中</text>
-        </g>
-        <g transform="rotate(12 82 65)">
-          <rect x="60" y="30" width="44" height="62" rx="7" fill="#198245" stroke="#0f542c" stroke-width="2"/>
-          <rect x="60" y="26" width="44" height="58" rx="7" fill="#fffdf5" stroke="#cbd5e1" stroke-width="2"/>
-          <rect x="68" y="34" width="28" height="42" rx="4" fill="none" stroke="#2563eb" stroke-width="3.5"/>
-        </g>
-        <g>
-          <rect x="38" y="36" width="46" height="66" rx="8" fill="#198245" stroke="#0f542c" stroke-width="2"/>
-          <rect x="38" y="31" width="46" height="62" rx="8" fill="#ffffff" stroke="#d49b35" stroke-width="2.2"/>
-          <text x="61" y="74" text-anchor="middle" font-size="34" font-weight="900" fill="#16a34a">發</text>
-        </g>
+      gameMahjong: `<svg viewBox="0 0 100 100" class="w-full h-full">
+        <rect x="24" y="14" width="52" height="72" rx="8" fill="#0E4B39"/>
+        <rect x="24" y="10" width="52" height="68" rx="8" fill="#FCFBF7" stroke="#C5A059" stroke-width="2"/>
+        <text x="50" y="57" text-anchor="middle" font-family="Noto Serif TC, serif" font-size="36" font-weight="900" fill="#0E4B39">發</text>
       </svg>`,
-      gamePoker: `<svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-md">
-        <g transform="rotate(-10 55 60)">
-          <rect x="26" y="18" width="56" height="80" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2.2"/>
-          <text x="34" y="38" font-size="18" font-weight="900" fill="#1e293b">A</text>
-          <text x="54" y="72" text-anchor="middle" font-size="38" fill="#1e293b">♠</text>
+      gamePoker: `<svg viewBox="0 0 100 100" class="w-full h-full">
+        <g transform="rotate(-10 46 48)">
+          <rect x="20" y="14" width="48" height="68" rx="6" fill="#FCFBF7" stroke="#C5A059" stroke-width="1.8"/>
+          <text x="27" y="31" font-size="14" font-weight="900" fill="#1E1C1A">A</text>
+          <text x="44" y="59" text-anchor="middle" font-size="30" fill="#1E1C1A">♠</text>
         </g>
-        <!-- 紅黑金籌碼 -->
-        <circle cx="82" cy="82" r="22" fill="#e03838" stroke="#ffffff" stroke-width="3" stroke-dasharray="6 4"/>
-        <circle cx="82" cy="82" r="15" fill="#b81d1d" stroke="#ffe270" stroke-width="2"/>
-        <text x="82" y="87" text-anchor="middle" font-size="13" font-weight="900" fill="#fff">100</text>
-        <circle cx="42" cy="90" r="17" fill="#1e293b" stroke="#ffe270" stroke-width="2.5" stroke-dasharray="5 3"/>
-        <circle cx="42" cy="90" r="10" fill="#334155"/>
-      </svg>`
+        <circle cx="70" cy="70" r="19" fill="#7A1C24" stroke="#E2C27D" stroke-width="2.5" stroke-dasharray="5 3"/>
+        <circle cx="70" cy="70" r="12" fill="#5B1218" stroke="#E2C27D" stroke-width="1.2"/>
+        <circle cx="46" cy="78" r="14" fill="#1E1C1A" stroke="#C5A059" stroke-width="2" stroke-dasharray="4 3"/>
+      </svg>`,
+      houseCard: `<svg viewBox="0 0 32 32" class="w-full h-full"><path d="M16 4 L29 14 L25 14 L25 27 L7 27 L7 14 L3 14 Z" fill="#C5A059" stroke="#6E511D" stroke-width="1.6" stroke-linejoin="round"/><rect x="12" y="17" width="8" height="10" rx="1.5" fill="#FCFBF7"/></svg>`,
+      benCoin: `<svg viewBox="0 0 32 32" class="w-full h-full"><circle cx="16" cy="16" r="14" fill="#C5A059" stroke="#6E511D" stroke-width="1.5"/><circle cx="16" cy="16" r="11" fill="#E2C27D"/><text x="16" y="20.5" text-anchor="middle" font-size="13" font-weight="900" fill="#2B1810">本</text></svg>`,
+      clubShield: `<svg viewBox="0 0 32 32" class="w-full h-full"><path d="M16 3 L27 7 V16 C27 22.5 22.5 27 16 29 C9.5 27 5 22.5 5 16 V7 Z" fill="#C5A059" stroke="#FCFBF7" stroke-width="1.5"/><polygon points="16,9 17.8,13.5 22.5,14 19,17.2 20,22 16,19.4 12,22 13,17.2 9.5,14 14.2,13.5" fill="#2B1810"/></svg>`,
+      gear: `<svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>`,
+      soundOn: `<svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>`,
+      soundOff: `<svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>`,
+      copy: `<svg viewBox="0 0 24 24" class="w-full h-full" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`,
+      exitDoor: `<svg viewBox="0 0 24 24" class="w-full h-full" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>`,
+      search: `<svg viewBox="0 0 24 24" class="w-full h-full" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>`,
+      history: `<svg viewBox="0 0 24 24" class="w-full h-full" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>`,
+      support: `<svg viewBox="0 0 24 24" class="w-full h-full" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>`,
+      shop: `<svg viewBox="0 0 24 24" class="w-full h-full" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>`,
+      rotatePhone: `<svg viewBox="0 0 64 64" class="w-full h-full" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="18" y="8" width="28" height="48" rx="5"/><circle cx="32" cy="49" r="2" fill="currentColor"/><path d="M52 24 C56 30, 56 38, 50 44" stroke-linecap="round"/><polyline points="54,44 50,44 50,40"/></svg>`,
+      chip: `<svg viewBox="0 0 28 28" class="w-full h-full drop-shadow"><circle cx="14" cy="14" r="12" fill="#7A1C24" stroke="#E2C27D" stroke-width="2.2" stroke-dasharray="4 2.5"/><circle cx="14" cy="14" r="7.5" fill="#5B1218" stroke="#E2C27D" stroke-width="1"/></svg>`
     };
 
-    // 6 位色彩飽滿的手繪男女頭像 SVG
+    // 6 Adult VIP Business Monogram / Silhouette Gold-Rimmed Avatars
+    function makeVipAvatar(initials, bgHex) {
+      return `<svg viewBox="0 0 64 64" class="w-full h-full">
+        <rect width="64" height="64" fill="${bgHex}"/>
+        <circle cx="32" cy="32" r="27" fill="none" stroke="#C5A059" stroke-width="1.2" opacity="0.65"/>
+        <path d="M14 64 C16 48, 24 44, 32 44 C40 44, 48 48, 50 64 Z" fill="#000000" opacity="0.22"/>
+        <text x="32" y="38" text-anchor="middle" font-family="Noto Serif TC, serif" font-size="22" font-weight="700" fill="#F5DFAB" letter-spacing="1">${initials}</text>
+      </svg>`;
+    }
+
     const AVATAR_SVGS = [
-      // 0: 雞槌戰神 (男，暖金背景+帥氣短髮)
-      `<svg viewBox="0 0 64 64" class="w-full h-full"><rect width="64" height="64" fill="#ffe58f"/><circle cx="32" cy="58" r="22" fill="#2496e8"/><circle cx="32" cy="30" r="16" fill="#ffd4a8"/><path d="M16 27 C16 13, 48 13, 48 27 C43 20, 21 20, 16 27 Z" fill="#3b2618"/><circle cx="26" cy="31" r="2.2" fill="#1e293b"/><circle cx="38" cy="31" r="2.2" fill="#1e293b"/><path d="M27 38 Q32 42 37 38" fill="none" stroke="#9a4b25" stroke-width="2.2" stroke-linecap="round"/></svg>`,
-      // 1: 文山阿豪 (男，薄荷綠背景+眼鏡)
-      `<svg viewBox="0 0 64 64" class="w-full h-full"><rect width="64" height="64" fill="#a7f3d0"/><circle cx="32" cy="58" r="22" fill="#198245"/><circle cx="32" cy="30" r="16" fill="#fbd0a0"/><path d="M16 26 C18 12, 46 12, 48 26 Z" fill="#1e293b"/><rect x="21" y="27" width="9" height="7" rx="2" fill="none" stroke="#1e293b" stroke-width="2"/><rect x="34" y="27" width="9" height="7" rx="2" fill="none" stroke="#1e293b" stroke-width="2"/><line x1="30" y1="30" x2="34" y2="30" stroke="#1e293b" stroke-width="2"/><path d="M28 39 Q32 41 36 39" fill="none" stroke="#9a4b25" stroke-width="2" stroke-linecap="round"/></svg>`,
-      // 2: 小雪 (女，粉橘背景+長髮)
-      `<svg viewBox="0 0 64 64" class="w-full h-full"><rect width="64" height="64" fill="#fed7aa"/><path d="M14 26 C14 10, 50 10, 50 26 L52 52 L12 52 Z" fill="#6b3410"/><circle cx="32" cy="58" r="21" fill="#e03838"/><circle cx="32" cy="31" r="15" fill="#ffe0bd"/><circle cx="26" cy="32" r="2.2" fill="#1e293b"/><circle cx="38" cy="32" r="2.2" fill="#1e293b"/><path d="M28 39 Q32 43 36 39" fill="none" stroke="#d94646" stroke-width="2.2" stroke-linecap="round"/></svg>`,
-      // 3: 景美老王 (男，天藍背景+棒球帽)
-      `<svg viewBox="0 0 64 64" class="w-full h-full"><rect width="64" height="64" fill="#bae6fd"/><circle cx="32" cy="58" r="22" fill="#d15b08"/><circle cx="32" cy="31" r="16" fill="#f7c899"/><path d="M15 24 C17 12, 47 12, 49 24 Z" fill="#e03838"/><rect x="14" y="22" width="38" height="4" rx="2" fill="#b81d1d"/><circle cx="26" cy="32" r="2.2" fill="#1e293b"/><circle cx="38" cy="32" r="2.2" fill="#1e293b"/><path d="M27 39 Q32 42 37 39" fill="none" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/></svg>`,
-      // 4: 木柵安娜 (女，暖黃背景+短捲髮)
-      `<svg viewBox="0 0 64 64" class="w-full h-full"><rect width="64" height="64" fill="#fef08a"/><circle cx="32" cy="28" r="20" fill="#854d0e"/><circle cx="32" cy="58" r="21" fill="#8b5cf6"/><circle cx="32" cy="31" r="15" fill="#ffe0bd"/><circle cx="26" cy="32" r="2.2" fill="#1e293b"/><circle cx="38" cy="32" r="2.2" fill="#1e293b"/><path d="M28 39 Q32 42 36 39" fill="none" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/></svg>`,
-      // 5: 信義凱哥 (男，淺青背景+西裝領)
-      `<svg viewBox="0 0 64 64" class="w-full h-full"><rect width="64" height="64" fill="#cffafe"/><circle cx="32" cy="58" r="22" fill="#334155"/><polygon points="27,44 37,44 32,56" fill="#ffffff"/><circle cx="32" cy="30" r="16" fill="#f5c69c"/><path d="M16 25 C20 12, 48 12, 48 25 C40 19, 24 21, 16 25 Z" fill="#1e293b"/><circle cx="26" cy="31" r="2.2" fill="#1e293b"/><circle cx="38" cy="31" r="2.2" fill="#1e293b"/><path d="M28 38 L36 38" stroke="#78350f" stroke-width="2.2" stroke-linecap="round"/></svg>`
+      makeVipAvatar('陳', '#0E4B39'),
+      makeVipAvatar('林', '#2B1810'),
+      makeVipAvatar('蘇', '#7A1C24'),
+      makeVipAvatar('張', '#1E293B'),
+      makeVipAvatar('許', '#3B2C22'),
+      makeVipAvatar('周', '#1B3A4B')
     ];
 
     function hydrateSvgs() {
@@ -948,7 +976,7 @@
 
     /**
      * ============================================================================
-     * 2. Web Audio API 清脆音效引擎
+     * 2. SYNCED SOFT CROUPIER WEB AUDIO ENGINE
      * ============================================================================
      */
     let soundEnabled = true;
@@ -962,7 +990,7 @@
       if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
     }
 
-    function playTone(freq, type = 'sine', dur = 0.09, vol = 0.14, delay = 0) {
+    function playTone(freq, type = 'sine', dur = 0.09, vol = 0.1, delay = 0) {
       if (!soundEnabled) return;
       try {
         ensureAudio();
@@ -980,15 +1008,44 @@
       } catch (e) {}
     }
 
+    // Soft filtered-noise card slide sound with slight pitch variation
+    function playCardSlide(pitchVar = 0) {
+      if (!soundEnabled) return;
+      try {
+        ensureAudio();
+        if (!audioCtx) return;
+        const len = Math.floor(audioCtx.sampleRate * 0.055);
+        const buf = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+        const data = buf.getChannelData(0);
+        for (let i = 0; i < len; i++) {
+          data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (len * 0.4));
+        }
+        const src = audioCtx.createBufferSource();
+        src.buffer = buf;
+        const filter = audioCtx.createBiquadFilter();
+        filter.type = 'bandpass';
+        filter.frequency.value = 1850 + pitchVar * 120;
+        filter.Q.value = 1.4;
+        const gain = audioCtx.createGain();
+        gain.gain.setValueAtTime(0.075, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.055);
+        src.connect(filter);
+        filter.connect(gain);
+        gain.connect(audioCtx.destination);
+        src.start();
+      } catch (e) {}
+    }
+
     const SFX = {
-      click: () => playTone(820, 'triangle', 0.05, 0.12),
-      select: () => playTone(980, 'sine', 0.05, 0.11),
-      deal: () => { playTone(640, 'sine', 0.05, 0.1, 0); playTone(940, 'triangle', 0.06, 0.1, 0.04); },
-      chip: () => { playTone(1200, 'sine', 0.04, 0.11, 0); playTone(1650, 'sine', 0.05, 0.1, 0.03); },
-      banker: () => { playTone(523, 'triangle', 0.09, 0.15, 0); playTone(659, 'triangle', 0.09, 0.15, 0.07); playTone(784, 'triangle', 0.18, 0.17, 0.14); },
-      niu: () => { playTone(587, 'sine', 0.1, 0.16, 0); playTone(880, 'triangle', 0.2, 0.18, 0.08); },
-      win: () => [523, 659, 784, 1046].forEach((f, i) => playTone(f, 'triangle', 0.13, 0.15, i * 0.07)),
-      lose: () => { playTone(330, 'sawtooth', 0.13, 0.08, 0); playTone(260, 'sawtooth', 0.2, 0.08, 0.11); }
+      click: () => playTone(720, 'triangle', 0.045, 0.08),
+      select: () => playTone(920, 'sine', 0.045, 0.07),
+      slide: (v = 0) => playCardSlide(v),
+      flip: () => playTone(1180, 'sine', 0.04, 0.055),
+      chip: () => { playTone(1480, 'sine', 0.04, 0.07, 0); playTone(1960, 'sine', 0.05, 0.06, 0.03); },
+      banker: () => { playTone(392, 'triangle', 0.14, 0.12, 0); playTone(587.3, 'triangle', 0.24, 0.13, 0.09); },
+      niu: () => { playTone(523.25, 'sine', 0.1, 0.11, 0); playTone(783.99, 'triangle', 0.2, 0.12, 0.08); },
+      win: () => [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => playTone(f, 'triangle', 0.15, 0.1, i * 0.07)),
+      lose: () => { playTone(311, 'triangle', 0.14, 0.08, 0); playTone(261.6, 'triangle', 0.22, 0.08, 0.12); }
     };
 
     function updateSoundIcons() {
@@ -1007,70 +1064,68 @@
 
     /**
      * ============================================================================
-     * 3. 全域狀態與公會資料
+     * 3. GLOBAL STATE & VIP CLUB DATA
      * ============================================================================
      */
     const AI_PLAYERS = [
-      { name: '文山阿豪', id: '610294', avatarIdx: 1 },
-      { name: '小雪', id: '729401', avatarIdx: 2 },
-      { name: '景美老王', id: '558120', avatarIdx: 3 },
-      { name: '木柵安娜', id: '831044', avatarIdx: 4 },
-      { name: '信義凱哥', id: '490218', avatarIdx: 5 }
+      { name: '林威廷', id: '610294', avatarIdx: 1 },
+      { name: '蘇婉晴', id: '729401', avatarIdx: 2 },
+      { name: '張家銘', id: '558120', avatarIdx: 3 },
+      { name: '許雅雯', id: '831044', avatarIdx: 4 },
+      { name: '周柏宇', id: '490218', avatarIdx: 5 }
     ];
 
     const appState = {
-      user: { name: '雞槌戰神', id: '682419', avatarIdx: 0, personalCards: 120 },
-      activeClubId: '886888',
+      user: { name: '陳志豪', id: '880168', avatarIdx: 0, personalCards: 128 },
+      activeClubId: '668899',
       clubs: [
         {
-          id: '886888', name: '雞槌歡樂會', leader: '大槌會長 (LINE: jichui888)',
-          members: 1286, poolCards: 3620, myScore: 480,
-          notice: '歡迎加入雞槌歡樂會！每日 20:00 準時開桌，全館支援七升搶莊，祝各位把把妞妞！',
+          id: '668899', name: '澳門御璽俱樂部', leader: '御璽會長 (LINE: macau_vip88)',
+          members: 1286, poolCards: 2450, myScore: 0,
+          notice: '歡迎蒞臨澳門御璽俱樂部。全館採極速定莊規則（無下倍數），支援七升倍率，祝各位手氣長紅。',
           rooms: [
-            { id: '80521', baseBet: 100, rounds: 8, currentRound: 3, mode: 'rob', qisheng: true, clubPay: true, manualReady: false, playersCount: 4, status: '牌局中', createdAt: '2026-11-29 20:10' },
-            { id: '80536', baseBet: 30, rounds: 12, currentRound: 1, mode: 'rob', qisheng: true, clubPay: true, manualReady: true, playersCount: 2, status: '等待中', createdAt: '2026-11-29 20:22' },
-            { id: '80498', baseBet: 200, rounds: 12, currentRound: 7, mode: 'rob', qisheng: true, clubPay: true, manualReady: false, playersCount: 6, status: '牌局中', createdAt: '2026-11-29 19:50' },
-            { id: '80542', baseBet: 20, rounds: 5, currentRound: 1, mode: 'normal', qisheng: false, clubPay: true, manualReady: false, playersCount: 3, status: '等待中', createdAt: '2026-11-29 20:26' }
+            { id: '66081', baseBet: 100, rounds: 8, currentRound: 3, mode: 'rob', qisheng: true, clubPay: true, manualReady: false, playersCount: 4, status: '牌局中', createdAt: '2026-11-29 20:10' },
+            { id: '66094', baseBet: 30, rounds: 12, currentRound: 1, mode: 'rob', qisheng: true, clubPay: true, manualReady: true, playersCount: 2, status: '等待中', createdAt: '2026-11-29 20:22' },
+            { id: '66052', baseBet: 200, rounds: 12, currentRound: 7, mode: 'rob', qisheng: true, clubPay: true, manualReady: false, playersCount: 6, status: '牌局中', createdAt: '2026-11-29 19:50' },
+            { id: '66105', baseBet: 20, rounds: 5, currentRound: 1, mode: 'normal', qisheng: false, clubPay: true, manualReady: false, playersCount: 3, status: '等待中', createdAt: '2026-11-29 20:26' }
           ],
           records: [
-            { roomId: '80312', date: '2026-11-29', time: '19:20', rule: '搶莊(七升) / 8局', baseBet: 100, myDelta: +560, playerIds: ['682419', '610294', '729401'] },
-            { roomId: '80190', date: '2026-11-28', time: '22:40', rule: '一般 / 8局', baseBet: 50, myDelta: -80, playerIds: ['682419', '558120', '490218'] }
+            { roomId: '65912', date: '2026-11-29', time: '19:20', rule: '搶莊(七升) / 8局', baseBet: 100, myDelta: +400, playerIds: ['880168', '610294', '729401'] },
+            { roomId: '65840', date: '2026-11-28', time: '22:40', rule: '一般 / 8局', baseBet: 50, myDelta: -150, playerIds: ['880168', '558120', '490218'] }
           ],
           ranking: [
-            { id: '610294', name: '文山阿豪', score: 3420, games: 72, bigWins: 19, cardsUsed: 56 },
-            { id: '729401', name: '小雪', score: 2150, games: 58, bigWins: 14, cardsUsed: 40 },
-            { id: '558120', name: '景美老王', score: 1280, games: 45, bigWins: 10, cardsUsed: 32 },
-            { id: '682419', name: '雞槌戰神', score: 480, games: 24, bigWins: 6, cardsUsed: 16 },
-            { id: '490218', name: '信義凱哥', score: -190, games: 31, bigWins: 4, cardsUsed: 24 },
-            { id: '831044', name: '木柵安娜', score: -540, games: 22, bigWins: 2, cardsUsed: 16 }
+            { id: '610294', name: '林威廷', score: 3420, games: 72, bigWins: 19, cardsUsed: 56 },
+            { id: '729401', name: '蘇婉晴', score: 2150, games: 58, bigWins: 14, cardsUsed: 40 },
+            { id: '558120', name: '張家銘', score: 1280, games: 45, bigWins: 10, cardsUsed: 32 },
+            { id: '880168', name: '陳志豪', score: 0, games: 24, bigWins: 6, cardsUsed: 16 },
+            { id: '490218', name: '周柏宇', score: -190, games: 31, bigWins: 4, cardsUsed: 24 },
+            { id: '831044', name: '許雅雯', score: -540, games: 22, bigWins: 2, cardsUsed: 16 }
           ]
         },
         {
-          id: '102938', name: '文山好友俱樂部', leader: '木柵阿明 (LINE: wenshan_ming)',
-          members: 342, poolCards: 980, myScore: -120,
-          notice: '在地好友輕鬆玩，底注 20~50 為主，歡迎開房約戰！',
+          id: '101888', name: '台北信義精英會', leader: '信義執行長 (LINE: xinyi_club)',
+          members: 540, poolCards: 1680, myScore: 320,
+          notice: '信義區商務好友專屬牌局，底注 50~200 為主。',
           rooms: [
-            { id: '30112', baseBet: 20, rounds: 8, currentRound: 2, mode: 'rob', qisheng: true, clubPay: true, manualReady: false, playersCount: 5, status: '牌局中', createdAt: '2026-11-29 20:05' }
+            { id: '10512', baseBet: 50, rounds: 8, currentRound: 2, mode: 'rob', qisheng: true, clubPay: true, manualReady: false, playersCount: 5, status: '牌局中', createdAt: '2026-11-29 20:05' }
           ],
-          records: [
-            { roomId: '30041', date: '2026-11-27', time: '21:15', rule: '一般 / 8局', baseBet: 20, myDelta: -120, playerIds: ['682419', '610294'] }
-          ],
+          records: [],
           ranking: [
-            { id: '729401', name: '小雪', score: 940, games: 26, bigWins: 8, cardsUsed: 16 },
-            { id: '682419', name: '雞槌戰神', score: -120, games: 8, bigWins: 1, cardsUsed: 8 }
+            { id: '729401', name: '蘇婉晴', score: 940, games: 26, bigWins: 8, cardsUsed: 16 },
+            { id: '880168', name: '陳志豪', score: 320, games: 8, bigWins: 2, cardsUsed: 8 }
           ]
         },
         {
-          id: '774411', name: '台北至尊棋牌社', leader: '台北社長 (LINE: tpe7744)',
-          members: 890, poolCards: 5400, myScore: 1360,
-          notice: '高注專區，全館開啟七升倍率，歡迎各路高手切磋！',
+          id: '779900', name: '永利私人沙龍', leader: '沙龍主理人 (LINE: wynn_salon)',
+          members: 890, poolCards: 5400, myScore: -180,
+          notice: '高注專區，全館支援極速七升搶莊。',
           rooms: [
             { id: '77019', baseBet: 200, rounds: 12, currentRound: 1, mode: 'rob', qisheng: true, clubPay: true, manualReady: false, playersCount: 2, status: '等待中', createdAt: '2026-11-29 20:25' }
           ],
           records: [],
           ranking: [
-            { id: '682419', name: '雞槌戰神', score: 1360, games: 36, bigWins: 12, cardsUsed: 32 },
-            { id: '490218', name: '信義凱哥', score: 880, games: 28, bigWins: 6, cardsUsed: 24 }
+            { id: '490218', name: '周柏宇', score: 1680, games: 28, bigWins: 7, cardsUsed: 24 },
+            { id: '880168', name: '陳志豪', score: -180, games: 12, bigWins: 3, cardsUsed: 12 }
           ]
         }
       ]
@@ -1080,7 +1135,7 @@
 
     /**
      * ============================================================================
-     * 4. 通用工具、畫面切換與彈窗
+     * 4. UI UTILITIES & NAVIGATION
      * ============================================================================
      */
     function showToast(msg) {
@@ -1116,10 +1171,9 @@
       target.classList.add('flex');
     }
 
-    // 登入 / 總大廳
     function loginApp(method) {
       SFX.win();
-      showToast(`已透過 ${method} 登入！歡迎，雞槌戰神`);
+      showToast(`已透過 ${method} 登入，歡迎回來，陳志豪`);
       syncMainLobby();
       switchScreen('screen-main-lobby');
     }
@@ -1147,7 +1201,7 @@
       document.getElementById('sup-line').value = '';
       document.getElementById('sup-msg').value = '';
       closeModal('modal-support');
-      showToast('問題回報已送出，客服將儘速與您聯繫！');
+      showToast('回報已送出，VIP 客服將儘速與您聯繫');
     }
 
     function openMainHistory() {
@@ -1157,7 +1211,7 @@
 
     /**
      * ============================================================================
-     * 5. 俱樂部大廳邏輯
+     * 5. CLUB LOBBY LOGIC
      * ============================================================================
      */
     function enterClubHall() {
@@ -1179,29 +1233,29 @@
       document.getElementById('club-hdr-id').textContent = c.id;
       document.getElementById('club-hdr-pool').textContent = c.poolCards.toLocaleString();
       const sEl = document.getElementById('club-hdr-score');
-      sEl.textContent = (c.myScore >= 0 ? '+' : '') + c.myScore.toLocaleString();
-      sEl.className = c.myScore >= 0 ? 'text-[#6ef09c]' : 'text-[#ff8585]';
+      sEl.textContent = (c.myScore > 0 ? '+' : '') + c.myScore.toLocaleString();
+      sEl.className = c.myScore >= 0 ? 'text-[#0E4B39]' : 'text-[#7A1C24]';
     }
 
     function openClubInfoModal() {
       const c = getClub();
       document.getElementById('club-info-body').innerHTML = `
-        <div class="bg-white p-3 rounded-xl border border-[#d8caa8] space-y-2">
-          <div class="flex justify-between"><span class="text-[#6b5b45]">公會名稱</span><b class="text-sm text-[#2e5945]">${c.name}</b></div>
+        <div class="bg-white p-3.5 rounded-xl border border-[#E7E2D8] space-y-2">
+          <div class="flex justify-between"><span class="text-[#6B6359]">俱樂部名稱</span><b class="font-serif-lux text-sm text-[#0E4B39]">${c.name}</b></div>
           <div class="flex justify-between items-center">
-            <span class="text-[#6b5b45]">公會 ID</span>
+            <span class="text-[#6B6359]">公會 ID</span>
             <div class="flex items-center gap-1.5">
-              <b class="text-[#2b2218]">${c.id}</b>
-              <button onclick="copyText('${c.id}','已複製公會 ID：${c.id}')" class="btn-3d btn-sky px-2 py-0.5 rounded text-[10px]">複製</button>
+              <b>${c.id}</b>
+              <button onclick="copyText('${c.id}','已複製公會 ID：${c.id}')" class="btn-lux btn-ivory-vip px-2 py-0.5 rounded text-[10px]">複製</button>
             </div>
           </div>
-          <div class="flex justify-between"><span class="text-[#6b5b45]">會長聯絡</span><b>${c.leader}</b></div>
-          <div class="flex justify-between"><span class="text-[#6b5b45]">公會人數</span><b>${c.members.toLocaleString()} 人</b></div>
-          <div class="flex justify-between"><span class="text-[#6b5b45]">公會房卡池</span><b class="text-[#b86b08]">${c.poolCards.toLocaleString()} 張</b></div>
+          <div class="flex justify-between"><span class="text-[#6B6359]">會長聯絡</span><b>${c.leader}</b></div>
+          <div class="flex justify-between"><span class="text-[#6B6359]">會員人數</span><b>${c.members.toLocaleString()} 人</b></div>
+          <div class="flex justify-between"><span class="text-[#6B6359]">公會房卡池</span><b class="text-[#8E6D32]">${c.poolCards.toLocaleString()} 張</b></div>
         </div>
-        <div class="bg-white p-3 rounded-xl border border-[#d8caa8]">
-          <div class="text-[11px] text-[#2e5945] font-black mb-1">公會備註</div>
-          <p class="text-[#4a3b2c] leading-relaxed">${c.notice}</p>
+        <div class="bg-white p-3.5 rounded-xl border border-[#E7E2D8]">
+          <div class="text-[11px] text-[#0E4B39] font-bold mb-1">會所公告</div>
+          <p class="text-[#3F3A35] leading-relaxed">${c.notice}</p>
         </div>
       `;
       openModal('modal-club-info');
@@ -1209,19 +1263,21 @@
 
     function switchClubTab(tab) {
       SFX.click();
+      const labels = { rooms: '房間', records: '戰績', ranking: '排行', switch: '切換公會' };
       ['rooms', 'records', 'ranking', 'switch'].forEach(t => {
         const p = document.getElementById(`club-tab-${t}`);
         p.classList.add('hidden');
         p.classList.remove('flex');
         const b = document.getElementById(`tab-btn-${t}`);
-        b.className = 'club-tab-btn flex items-center justify-center text-[#c7f0dc] hover:bg-[#19634b]';
+        b.textContent = labels[t];
+        b.className = 'club-tab-btn flex items-center justify-center text-[#5C554C] hover:bg-[#F6F3EC]';
       });
       const activeP = document.getElementById(`club-tab-${tab}`);
       activeP.classList.remove('hidden');
       if (tab !== 'rooms') activeP.classList.add('flex');
 
       const activeB = document.getElementById(`tab-btn-${tab}`);
-      activeB.className = 'club-tab-btn flex items-center justify-center bg-[#e8b339] text-[#3d2200] shadow-inner';
+      activeB.className = 'club-tab-btn flex items-center justify-center bg-[#0E4B39] text-[#E2C27D] font-bold';
 
       if (tab === 'rooms') renderClubRooms();
       if (tab === 'records') renderClubRecords();
@@ -1234,21 +1290,21 @@
       document.getElementById('room-list-grid').innerHTML = c.rooms.map(r => {
         const isPlaying = r.status === '牌局中';
         const isFull = r.playersCount >= 6;
-        const ruleTxt = `${r.mode === 'rob' ? '搶莊' : '一般'}${r.qisheng ? '(七升)' : ''}房 / ${r.rounds}局 / ${r.clubPay ? '公會扣卡' : '房主扣卡'}`;
+        const ruleTxt = `${r.mode === 'rob' ? '搶莊' : '一般'}${r.qisheng ? '(七升)' : ''} / ${r.rounds}局 / ${r.clubPay ? '公會扣卡' : '房主扣卡'}`;
         return `
-          <div onclick="promptJoinRoom('${r.id}')" class="room-card-green cursor-pointer rounded-2xl p-3.5 relative overflow-hidden flex items-center justify-between gap-3">
-            ${isPlaying ? `<div class="absolute top-0 left-0 bg-[#f5c523] text-[#4a2600] text-[10px] font-black px-3 py-0.5 rounded-br-xl shadow">牌局中</div>` : `<div class="absolute top-0 left-0 bg-[#e2f7eb] text-[#185233] text-[10px] font-black px-3 py-0.5 rounded-br-xl shadow">等待中</div>`}
-            <div class="pt-3.5 text-white">
+          <div onclick="promptJoinRoom('${r.id}')" class="lux-room-card cursor-pointer rounded-xl p-4 relative overflow-hidden flex items-center justify-between gap-3">
+            <div class="absolute top-0 left-0 px-3 py-0.5 text-[10px] font-bold rounded-br-lg ${isPlaying ? 'bg-[#7A1C24] text-[#FCFBF7]' : 'bg-[#0E4B39] text-[#E2C27D]'}">${r.status}</div>
+            <div class="pt-3.5">
               <div class="flex items-center gap-2">
-                <span class="text-sm font-black text-[#fff3b0]">房號 ${r.id}</span>
-                <span class="text-xs font-black bg-black/20 px-2 py-0.5 rounded-md">籌碼底注 ${r.baseBet}</span>
+                <span class="font-serif-lux text-sm font-bold text-[#1E1C1A]">房號 ${r.id}</span>
+                <span class="text-xs font-bold bg-[#F6F0E0] text-[#8E6D32] border border-[#C5A059]/50 px-2 py-0.5 rounded">底注 ${r.baseBet}</span>
               </div>
-              <div class="text-xs font-bold mt-1 text-[#ecfdf5]">${ruleTxt}</div>
-              <div class="text-[10px] text-[#bbf7d0] mt-0.5">${r.createdAt}</div>
+              <div class="text-xs font-medium mt-1 text-[#3F3A35]">${ruleTxt}</div>
+              <div class="text-[10px] text-[#7D756B] mt-0.5">${r.createdAt}</div>
             </div>
-            <div class="btn-3d ${isFull ? 'btn-slate' : 'btn-gold'} w-14 h-14 rounded-full flex flex-col items-center justify-center shrink-0">
+            <div class="btn-lux ${isFull ? 'btn-ivory-vip' : 'btn-gold-vip'} w-14 h-14 rounded-full flex flex-col items-center justify-center shrink-0">
               <span class="text-xs font-black leading-none">${r.playersCount}/6</span>
-              <span class="text-[11px] font-black mt-0.5">${isFull ? '觀戰' : '加入'}</span>
+              <span class="text-[10px] font-bold mt-0.5">${isFull ? '觀戰' : '加入'}</span>
             </div>
           </div>
         `;
@@ -1266,12 +1322,11 @@
       const r = getClub().rooms.find(x => x.id === roomId);
       if (!r) return;
       pendingRoomId = roomId;
-      const modeTxt = `${r.mode === 'rob' ? '搶莊' : '一般'}${r.qisheng ? '(七升)' : ''}`;
+      const modeTxt = `${r.mode === 'rob' ? '搶莊' : '一般'}${r.qisheng ? ' · 七升' : ' · 一般倍率'}`;
       document.getElementById('join-confirm-body').innerHTML = `
-        <div class="text-base font-black text-[#2e5945]">房號 ${r.id}</div>
-        <div>第 ${r.currentRound}/${r.rounds} 局，人數 ${r.playersCount}/6，底注 ${r.baseBet}</div>
-        <div class="text-[#b85000]">玩法：${modeTxt}</div>
-        <div class="pt-1 text-[#6b5b45]">確認進入房號 ${r.id}？</div>
+        <div class="font-serif-lux text-base font-bold text-[#0E4B39]">房號 ${r.id}</div>
+        <div class="text-[#3F3A35]">第 ${r.currentRound}/${r.rounds} 局 · 人數 ${r.playersCount}/6 · 底注 ${r.baseBet}</div>
+        <div class="font-bold text-[#7A1C24]">玩法：${modeTxt}</div>
       `;
       openModal('modal-join-confirm');
     }
@@ -1297,17 +1352,17 @@
       const manualReady = document.getElementById('cr-manual-ready').checked;
 
       if (clubPay) {
-        if (c.poolCards < rounds) { showToast('公會房卡池不足！'); return; }
+        if (c.poolCards < rounds) { showToast('公會房卡池不足'); return; }
         c.poolCards -= rounds;
       } else {
-        if (appState.user.personalCards < rounds) { showToast('個人房卡不足！'); return; }
+        if (appState.user.personalCards < rounds) { showToast('個人房卡不足'); return; }
         appState.user.personalCards -= rounds;
       }
 
       const newRoom = {
-        id: String(Math.floor(81000 + Math.random() * 18000)),
+        id: String(Math.floor(66200 + Math.random() * 18000)),
         baseBet, rounds, currentRound: 1, mode, qisheng, clubPay, manualReady,
-        playersCount: 1, status: '等待中', createdAt: '2026-11-29 20:29'
+        playersCount: 1, status: '等待中', createdAt: '2026-11-29 21:27'
       };
       c.rooms.unshift(newRoom);
       syncClubHeader();
@@ -1329,18 +1384,18 @@
       });
       const box = document.getElementById('records-list-container');
       if (!list.length) {
-        box.innerHTML = `<div class="text-center py-10 text-xs font-bold text-[#6b5b45]">查無符合條件的對戰紀錄</div>`;
+        box.innerHTML = `<div class="text-center py-10 text-xs text-[#7D756B]">查無符合條件的對戰紀錄</div>`;
         return;
       }
       box.innerHTML = list.map(rec => `
-        <div class="px-4 py-2.5 flex items-center justify-between text-xs hover:bg-[#fffdf5]">
+        <div class="px-4 py-3 flex items-center justify-between text-xs hover:bg-[#F6F3EC]">
           <div>
-            <div class="font-black text-[#2b2218]">房號 ${rec.roomId} <span class="text-[#2e5945] ml-2">${rec.rule}</span></div>
-            <div class="text-[11px] text-[#6b5b45] font-bold mt-0.5">${rec.date} ${rec.time} ｜ 底注 ${rec.baseBet}</div>
+            <div class="font-bold text-[#1E1C1A]">房號 ${rec.roomId} <span class="text-[#0E4B39] ml-2">${rec.rule}</span></div>
+            <div class="text-[11px] text-[#7D756B] mt-0.5">${rec.date} ${rec.time} ｜ 底注 ${rec.baseBet}</div>
           </div>
           <div class="text-right">
-            <div class="text-[10px] text-[#6b5b45] font-bold">個人輸贏</div>
-            <div class="text-base font-black ${rec.myDelta >= 0 ? 'text-[#198245]' : 'text-[#e03838]'}">${rec.myDelta >= 0 ? '+' : ''}${rec.myDelta}</div>
+            <div class="text-[10px] text-[#7D756B]">個人結算</div>
+            <div class="text-base font-black ${rec.myDelta >= 0 ? 'text-[#0E4B39]' : 'text-[#7A1C24]'}">${rec.myDelta > 0 ? '+' : ''}${rec.myDelta}</div>
           </div>
         </div>
       `).join('');
@@ -1350,27 +1405,27 @@
       const c = getClub();
       const sorted = [...c.ranking].sort((a, b) => b.score - a.score);
       const badge = (i) => {
-        if (i === 0) return `<span class="inline-block px-2 py-0.5 rounded-full bg-[#f5b423] text-[#4a2600] font-black">第1名</span>`;
-        if (i === 1) return `<span class="inline-block px-2 py-0.5 rounded-full bg-[#cbd5e1] text-[#334155] font-black">第2名</span>`;
-        if (i === 2) return `<span class="inline-block px-2 py-0.5 rounded-full bg-[#e59a5c] text-[#4a2600] font-black">第3名</span>`;
-        return `<span class="font-bold text-[#6b5b45]">${i + 1}</span>`;
+        if (i === 0) return `<span class="inline-block px-2 py-0.5 rounded bg-[#C5A059] text-[#24190A] font-black">1st</span>`;
+        if (i === 1) return `<span class="inline-block px-2 py-0.5 rounded bg-[#CBD5E1] text-[#1E293B] font-black">2nd</span>`;
+        if (i === 2) return `<span class="inline-block px-2 py-0.5 rounded bg-[#B87333] text-white font-black">3rd</span>`;
+        return `<span class="font-bold text-[#7D756B]">${i + 1}</span>`;
       };
       document.getElementById('ranking-list-body').innerHTML = sorted.map((p, i) => `
-        <div class="grid grid-cols-12 px-3 py-2 items-center ${p.id === appState.user.id ? 'bg-[#fef3c7]' : ''}">
+        <div class="grid grid-cols-12 px-3 py-2.5 items-center ${p.id === appState.user.id ? 'bg-[#F6F0E0]' : ''}">
           <div class="col-span-2 text-center">${badge(i)}</div>
-          <div class="col-span-4 font-black">${p.name} <span class="text-[10px] text-[#6b5b45]">(${p.id})</span></div>
-          <div class="col-span-2 text-right font-black ${p.score >= 0 ? 'text-[#198245]' : 'text-[#e03838]'}">${p.score >= 0 ? '+' : ''}${p.score.toLocaleString()}</div>
-          <div class="col-span-2 text-center font-bold">${p.games} / <span class="text-[#b86b08]">${p.bigWins}</span></div>
-          <div class="col-span-2 text-right font-bold">${p.cardsUsed}</div>
+          <div class="col-span-4 font-bold">${p.name} <span class="text-[10px] text-[#7D756B]">(${p.id})</span></div>
+          <div class="col-span-2 text-right font-black ${p.score >= 0 ? 'text-[#0E4B39]' : 'text-[#7A1C24]'}">${p.score > 0 ? '+' : ''}${p.score.toLocaleString()}</div>
+          <div class="col-span-2 text-center">${p.games} / <span class="text-[#8E6D32] font-bold">${p.bigWins}</span></div>
+          <div class="col-span-2 text-right">${p.cardsUsed}</div>
         </div>
       `).join('');
 
       const myIdx = sorted.findIndex(x => x.id === appState.user.id);
       const me = sorted[myIdx] || { name: appState.user.name, id: appState.user.id, score: c.myScore, games: 0, bigWins: 0, cardsUsed: 0 };
       document.getElementById('ranking-my-sticky').innerHTML = `
-        <div class="col-span-2 text-center">我的第 ${myIdx >= 0 ? myIdx + 1 : '-'} 名</div>
+        <div class="col-span-2 text-center">第 ${myIdx >= 0 ? myIdx + 1 : '-'} 名</div>
         <div class="col-span-4">${me.name} (${me.id})</div>
-        <div class="col-span-2 text-right ${me.score >= 0 ? 'text-[#198245]' : 'text-[#e03838]'}">${me.score >= 0 ? '+' : ''}${me.score.toLocaleString()}</div>
+        <div class="col-span-2 text-right ${me.score >= 0 ? 'text-[#0E4B39]' : 'text-[#7A1C24]'}">${me.score > 0 ? '+' : ''}${me.score.toLocaleString()}</div>
         <div class="col-span-2 text-center">${me.games} / ${me.bigWins}</div>
         <div class="col-span-2 text-right">${me.cardsUsed}</div>
       `;
@@ -1380,14 +1435,14 @@
       document.getElementById('club-switch-list').innerHTML = appState.clubs.map(c => {
         const active = c.id === appState.activeClubId;
         return `
-          <div onclick="selectClub('${c.id}')" class="cursor-pointer bg-[#faf5e8] border-2 ${active ? 'border-[#f5b423] ring-2 ring-[#f5b423]' : 'border-[#2e5945]'} rounded-2xl p-3.5 shadow flex flex-col justify-between">
+          <div onclick="selectClub('${c.id}')" class="cursor-pointer bg-[#FCFBF7] border ${active ? 'border-[#0E4B39] ring-1 ring-[#0E4B39]' : 'border-[#C5A059]/60'} rounded-xl p-4 shadow-sm flex flex-col justify-between transition hover:shadow-md">
             <div>
-              <div class="text-sm font-black text-[#2e5945]">${c.name}</div>
-              <div class="text-[11px] font-bold text-[#6b5b45]">ID: ${c.id} · ${c.members.toLocaleString()} 人</div>
+              <div class="font-serif-lux text-sm font-bold text-[#0E4B39]">${c.name}</div>
+              <div class="text-[11px] text-[#7D756B] mt-0.5">ID: ${c.id} · ${c.members.toLocaleString()} 會員</div>
             </div>
-            <div class="mt-3 flex items-center justify-between text-xs font-black">
-              <span>本積分：<b class="${c.myScore >= 0 ? 'text-[#198245]' : 'text-[#e03838]'}">${c.myScore >= 0 ? '+' : ''}${c.myScore}</b></span>
-              <span class="px-2.5 py-0.5 rounded-full text-[10px] ${active ? 'bg-[#e8b339] text-[#3d2200]' : 'bg-[#2e5945] text-white'}">${active ? '目前公會' : '切換'}</span>
+            <div class="mt-3.5 flex items-center justify-between text-xs font-bold">
+              <span>本積分：<b class="${c.myScore >= 0 ? 'text-[#0E4B39]' : 'text-[#7A1C24]'}">${c.myScore > 0 ? '+' : ''}${c.myScore}</b></span>
+              <span class="px-2.5 py-0.5 rounded text-[10px] ${active ? 'bg-[#0E4B39] text-[#E2C27D]' : 'bg-[#E7E2D8] text-[#3F3A35]'}">${active ? '目前公會' : '切換'}</span>
             </div>
           </div>
         `;
@@ -1405,19 +1460,19 @@
       const v = document.getElementById('join-club-input').value.trim();
       if (!v) { showToast('請輸入公會 ID'); return; }
       document.getElementById('join-club-input').value = '';
-      showToast(`已送出加入公會 ${v} 的申請！`);
+      showToast(`已送出加入公會 ${v} 的申請`);
     }
 
     /**
      * ============================================================================
-     * 6. 6 人搶莊妞妞核心演算法 (一般倍率 vs 七升倍率)
+     * 6. 6-PLAYER NIU NIU EVALUATION ENGINE (EXACT GENERAL & SEVEN-UP RULES)
      * ============================================================================
      */
     const SUITS = [
-      { symbol: '♠', w: 4, color: 'text-slate-900' },
-      { symbol: '♥', w: 3, color: 'text-red-600' },
-      { symbol: '♦', w: 2, color: 'text-red-600' },
-      { symbol: '♣', w: 1, color: 'text-slate-900' }
+      { symbol: '♠', w: 4, color: 'text-[#1E1C1A]' },
+      { symbol: '♥', w: 3, color: 'text-[#9E1B24]' },
+      { symbol: '♦', w: 2, color: 'text-[#9E1B24]' },
+      { symbol: '♣', w: 1, color: 'text-[#1E1C1A]' }
     ];
     const RANKS = [
       { label: 'A', raw: 1, val: 1 }, { label: '2', raw: 2, val: 2 }, { label: '3', raw: 3, val: 3 },
@@ -1441,7 +1496,7 @@
         const map = { 13: 8, 12: 7, 11: 6, 10: 5, 9: 4, 8: 3, 7: 2 };
         return map[score] || 1;
       } else {
-        const map = { 13: 6, 12: 5, 11: 4, 10: 3, 9: 2, 8: 2, 7: 2 };
+        const map = { 13: 8, 12: 6, 11: 5, 10: 3, 9: 2, 8: 2, 7: 2 };
         return map[score] || 1;
       }
     }
@@ -1486,17 +1541,187 @@
 
     /**
      * ============================================================================
-     * 7. 6 人實戰牌桌狀態機
+     * 7. 60FPS GPU DEALING, 3D FLIP & CHIP FLIGHT ANIMATION ENGINE
+     * ============================================================================
+     */
+    const animLayer = document.getElementById('deal-anim-layer');
+    let activeAnimTimeouts = [];
+
+    function clearAnimLayer() {
+      activeAnimTimeouts.forEach(t => clearTimeout(t));
+      activeAnimTimeouts = [];
+      animLayer.innerHTML = '';
+    }
+
+    function scheduleAnim(fn, ms) {
+      const id = setTimeout(fn, ms);
+      activeAnimTimeouts.push(id);
+      return id;
+    }
+
+    /**
+     * Spawn a GPU-accelerated flying card from center deck to exact slot coordinates
+     */
+    function flyCardToSlot(seatIdx, cardIdx, flipOnLand, isFifthGlow, onLanded) {
+      const deckEl = document.getElementById('center-deck');
+      const slotEl = document.getElementById(`card-slot-${seatIdx}-${cardIdx}`);
+      if (!deckEl || !slotEl) {
+        if (onLanded) onLanded();
+        return;
+      }
+
+      const deckRect = deckEl.getBoundingClientRect();
+      const slotRect = slotEl.getBoundingClientRect();
+
+      const startX = deckRect.left + deckRect.width / 2 - slotRect.width / 2;
+      const startY = deckRect.top + deckRect.height / 2 - slotRect.height / 2;
+      const dx = slotRect.left - startX;
+      const dy = slotRect.top - startY;
+
+      const clone = document.createElement('div');
+      clone.className = 'flying-card lux-card-back';
+      clone.style.width = `${slotRect.width}px`;
+      clone.style.height = `${slotRect.height}px`;
+      clone.style.left = `${startX}px`;
+      clone.style.top = `${startY}px`;
+      clone.style.opacity = '0.95';
+      const startRot = (seatIdx % 2 === 0 ? -10 : 10);
+      clone.style.transform = `translate3d(0, 0, 0) scale(0.55) rotate(${startRot}deg)`;
+      clone.style.transition = 'transform 300ms cubic-bezier(0.22, 1, 0.36, 1), opacity 180ms ease-out';
+      animLayer.appendChild(clone);
+
+      SFX.slide((cardIdx + seatIdx) % 4);
+
+      // Force layout frame then trigger GPU transition
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          clone.style.transform = `translate3d(${dx}px, ${dy}px, 0) scale(1) rotate(0deg)`;
+          clone.style.opacity = '1';
+        });
+      });
+
+      scheduleAnim(() => {
+        clone.remove();
+        slotEl.classList.remove('is-dealt-hidden');
+        if (isFifthGlow) slotEl.classList.add('card-5th-glow');
+
+        if (flipOnLand) {
+          scheduleAnim(() => {
+            const inner = slotEl.querySelector('.card-inner');
+            if (inner) {
+              inner.classList.remove('is-face-down');
+              SFX.flip();
+            }
+            if (onLanded) onLanded();
+          }, 40);
+        } else {
+          if (onLanded) onLanded();
+        }
+      }, 305);
+    }
+
+    /**
+     * Round-robin GPU dealing for a range of card indices [startIdx .. endIdx]
+     */
+    function dealCardsRoundRobin(startIdx, endIdx, onComplete) {
+      let step = 0;
+      const staggerMs = 48;
+      let totalCards = (endIdx - startIdx + 1) * 6;
+      let landedCount = 0;
+
+      for (let cIdx = startIdx; cIdx <= endIdx; cIdx++) {
+        for (let sIdx = 0; sIdx < 6; sIdx++) {
+          const delay = step * staggerMs;
+          step++;
+          const isPlayer = sIdx === 0;
+          const isFifth = cIdx === 4;
+          scheduleAnim(() => {
+            flyCardToSlot(sIdx, cIdx, isPlayer, isPlayer && isFifth, () => {
+              landedCount++;
+              if (landedCount === totalCards && onComplete) onComplete();
+            });
+          }, delay);
+        }
+      }
+    }
+
+    /**
+     * Smooth Chip Flight from one seat avatar to another
+     */
+    function flyChipsBetweenSeats(fromSeat, toSeat, count = 4) {
+      const fromEl = document.getElementById(`av-box-${fromSeat}`);
+      const toEl = document.getElementById(`av-box-${toSeat}`);
+      if (!fromEl || !toEl) return;
+
+      const fRect = fromEl.getBoundingClientRect();
+      const tRect = toEl.getBoundingClientRect();
+      const sx = fRect.left + fRect.width / 2 - 12;
+      const sy = fRect.top + fRect.height / 2 - 12;
+      const tx = tRect.left + tRect.width / 2 - 12;
+      const ty = tRect.top + tRect.height / 2 - 12;
+
+      for (let i = 0; i < count; i++) {
+        scheduleAnim(() => {
+          const chip = document.createElement('div');
+          chip.className = 'flying-chip';
+          chip.innerHTML = SVGS.chip;
+          const ox = (Math.random() - 0.5) * 18;
+          const oy = (Math.random() - 0.5) * 18;
+          chip.style.left = `${sx + ox}px`;
+          chip.style.top = `${sy + oy}px`;
+          chip.style.opacity = '1';
+          chip.style.transform = 'translate3d(0, 0, 0) scale(0.85)';
+          chip.style.transition = 'transform 460ms cubic-bezier(0.22, 1, 0.36, 1), opacity 160ms ease-in 340ms';
+          animLayer.appendChild(chip);
+
+          if (i === 0) SFX.chip();
+
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+              chip.style.transform = `translate3d(${tx - sx}px, ${ty - sy}px, 0) scale(1)`;
+              chip.style.opacity = '0';
+            });
+          });
+
+          scheduleAnim(() => chip.remove(), 520);
+        }, i * 55);
+      }
+    }
+
+    /**
+     * Smoothly sweep existing cards toward center before next round
+     */
+    function sweepTableCards(onDone) {
+      const slots = document.querySelectorAll('.card-slot');
+      if (!slots.length) { onDone(); return; }
+      const deckEl = document.getElementById('center-deck');
+      const dRect = deckEl ? deckEl.getBoundingClientRect() : { left: window.innerWidth / 2, top: window.innerHeight / 2 };
+
+      slots.forEach(s => {
+        const r = s.getBoundingClientRect();
+        const dx = (dRect.left - r.left) * 0.55;
+        const dy = (dRect.top - r.top) * 0.55;
+        s.style.transition = 'transform 260ms ease-in, opacity 240ms ease-in';
+        s.style.transform = `translate3d(${dx}px, ${dy}px, 0) scale(0.5)`;
+        s.style.opacity = '0';
+      });
+      scheduleAnim(onDone, 280);
+    }
+
+    /**
+     * ============================================================================
+     * 8. STREAMLINED 6-PLAYER TABLE STATE MACHINE (NO BETTING MULTIPLIER PHASE!)
      * ============================================================================
      */
     const tableState = {
       room: null, currentRound: 1, phase: 'IDLE', timer: null, autoNextTimer: null,
-      autoNext: false, bankerIdx: null, bankerMult: 1, selectedIdx: [], myRevealed: false, players: []
+      autoNext: false, bankerIdx: null, selectedIdx: [], myRevealed: false, players: []
     };
 
     function clearTimers() {
       clearInterval(tableState.timer);
       clearTimeout(tableState.autoNextTimer);
+      clearAnimLayer();
     }
 
     function startTable(room) {
@@ -1505,12 +1730,13 @@
       tableState.currentRound = 1;
       tableState.autoNext = false;
       tableState.players = [
-        { seat: 0, id: appState.user.id, name: appState.user.name, avatarIdx: 0, isMe: true, roomScore: 0, cards: [], bid: null, bet: 1, hasBet: false, eval: null, delta: null },
-        ...AI_PLAYERS.map((ai, i) => ({ seat: i + 1, id: ai.id, name: ai.name, avatarIdx: ai.avatarIdx, isMe: false, roomScore: 0, cards: [], bid: null, bet: 1, hasBet: false, eval: null, delta: null }))
+        { seat: 0, id: appState.user.id, name: appState.user.name, avatarIdx: 0, isMe: true, roomScore: 0, cards: [], grab: null, eval: null, delta: null },
+        ...AI_PLAYERS.map((ai, i) => ({ seat: i + 1, id: ai.id, name: ai.name, avatarIdx: ai.avatarIdx, isMe: false, roomScore: 0, cards: [], grab: null, eval: null, delta: null }))
       ];
 
       document.getElementById('hud-room-id').textContent = `#${room.id}`;
-      document.getElementById('hud-rule-badge').textContent = `${room.mode === 'rob' ? '搶莊' : '一般'}${room.qisheng ? '(七升)' : ''} · 底注${room.baseBet}`;
+      const ruleName = room.mode === 'rob' ? `搶莊·${room.qisheng ? '七升' : '一般'}` : `輪莊·${room.qisheng ? '七升' : '一般'}`;
+      document.getElementById('hud-rule-badge').textContent = `${ruleName} · 底注 ${room.baseBet}`;
       switchScreen('screen-table');
       prepareRound();
     }
@@ -1545,191 +1771,168 @@
 
     function prepareRound() {
       clearTimers();
-      document.getElementById('hud-round').textContent = `第 ${tableState.currentRound}/${tableState.room.rounds} 局`;
+      document.getElementById('hud-round').textContent = `第 ${tableState.currentRound} / ${tableState.room.rounds} 局`;
       document.getElementById('niu-calc-bar').classList.add('hidden');
 
       tableState.bankerIdx = null;
-      tableState.bankerMult = 1;
       tableState.selectedIdx = [];
       tableState.myRevealed = false;
       tableState.players.forEach(p => {
-        p.cards = []; p.bid = null; p.bet = 1; p.hasBet = false; p.eval = null; p.delta = null;
+        p.cards = []; p.grab = null; p.eval = null; p.delta = null;
       });
-      renderSeats({ showCards: false });
+      renderSeatsStructure(false);
 
       if (tableState.room.manualReady && tableState.currentRound === 1) {
         tableState.phase = 'READY';
-        setBanner('等待玩家準備開始');
-        document.getElementById('table-controls').innerHTML = `<button onclick="beginDeal()" class="btn-3d btn-emerald px-8 py-2 rounded-xl text-sm">準備開始</button>`;
+        setBanner('等待會員準備開局');
+        document.getElementById('table-controls').innerHTML = `<button onclick="beginDeal()" class="btn-lux btn-gold-vip px-8 py-2 rounded-lg text-sm">準備開局</button>`;
       } else {
         tableState.phase = 'READY';
-        setBanner('即將發牌...', 2);
-        document.getElementById('table-controls').innerHTML = `<span class="text-xs text-[#ffe270] font-black">6 位玩家已就座，準備發牌...</span>`;
-        runCountdown(2, beginDeal);
+        setBanner('即將發牌', 1);
+        document.getElementById('table-controls').innerHTML = `<span class="text-xs text-[#E2C27D] tracking-wider">六位貴賓已就座，荷官準備發牌...</span>`;
+        runCountdown(1, beginDeal);
       }
     }
 
     function beginDeal() {
       clearTimers();
-      SFX.deal();
       const deck = createDeck();
       tableState.players.forEach(p => {
         p.cards = deck.splice(0, 5);
         p.eval = evaluateHand(p.cards, tableState.room.qisheng);
       });
 
+      // Pre-allocate all 5 card slots hidden so getBoundingClientRect() is exact
+      renderSeatsStructure(true);
+
       if (tableState.room.mode === 'normal') {
+        // General Mode: Rotating Banker -> Deal all 5 cards smoothly -> Niu Calc
         tableState.bankerIdx = (tableState.currentRound - 1) % 6;
-        tableState.bankerMult = 1;
-        renderSeats({ showCards: true, revealMyFifth: false, revealAll: false });
-        enterBetPhase();
+        updateSeatBadges();
+        tableState.phase = 'DEALING';
+        setBanner('荷官發牌中...');
+        document.getElementById('table-controls').innerHTML = `<span class="text-xs text-[#E2C27D]">本局由 ${tableState.players[tableState.bankerIdx].name} 坐莊</span>`;
+        dealCardsRoundRobin(0, 4, () => {
+          enterRevealPhase();
+        });
         return;
       }
 
-      tableState.phase = 'BID';
-      renderSeats({ showCards: true, revealMyFifth: false, revealAll: false });
-      setBanner('明牌搶莊中', 5);
+      // Grab Banker Mode: Deal first 4 cards smoothly -> Grab Banker (不搶 / 搶莊)
+      tableState.phase = 'DEALING';
+      setBanner('荷官發牌中...');
+      document.getElementById('table-controls').innerHTML = `<span class="text-xs text-[#E2C27D]">發放前 4 張牌...</span>`;
+      dealCardsRoundRobin(0, 3, () => {
+        enterGrabBankerPhase();
+      });
+    }
 
+    function enterGrabBankerPhase() {
+      tableState.phase = 'GRAB';
+      setBanner('請選擇是否搶莊', 6);
+
+      // ONLY TWO BUTTONS: 不搶 & 搶莊
       document.getElementById('table-controls').innerHTML = `
-        <button onclick="playerBid(0)" class="btn-3d btn-slate px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm">不搶</button>
-        <button onclick="playerBid(1)" class="btn-3d btn-gold px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm">1 倍</button>
-        <button onclick="playerBid(2)" class="btn-3d btn-gold px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm">2 倍</button>
-        <button onclick="playerBid(3)" class="btn-3d btn-gold px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm">3 倍</button>
-        <button onclick="playerBid(4)" class="btn-3d btn-gold px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm">4 倍</button>
+        <button onclick="playerGrab(false)" class="btn-lux btn-charcoal-vip px-8 py-2 rounded-lg text-sm">不搶</button>
+        <button onclick="playerGrab(true)" class="btn-lux btn-gold-vip px-9 py-2 rounded-lg text-sm">搶莊</button>
       `;
 
+      // AI realistic grab decision based on first 4 cards
       tableState.players.slice(1).forEach(ai => {
-        setTimeout(() => {
-          if (tableState.phase !== 'BID') return;
-          const high = ai.cards.slice(0, 4).filter(c => c.raw >= 10).length;
-          const opts = high >= 2 ? [1, 2, 3, 4] : [0, 0, 1, 2];
-          submitBid(ai.seat, opts[Math.floor(Math.random() * opts.length)]);
-        }, 450 + Math.random() * 1400);
+        scheduleAnim(() => {
+          if (tableState.phase !== 'GRAB') return;
+          const highCount = ai.cards.slice(0, 4).filter(c => c.raw >= 10).length;
+          const willGrab = highCount >= 2 ? Math.random() < 0.72 : Math.random() < 0.28;
+          submitGrab(ai.seat, willGrab);
+        }, 420 + Math.random() * 1400);
       });
 
-      runCountdown(5, () => {
-        if (tableState.phase === 'BID' && tableState.players[0].bid === null) submitBid(0, 0);
+      runCountdown(6, () => {
+        if (tableState.phase === 'GRAB' && tableState.players[0].grab === null) submitGrab(0, false);
       });
     }
 
-    function playerBid(mult) {
-      if (tableState.phase !== 'BID') return;
+    function playerGrab(willGrab) {
+      if (tableState.phase !== 'GRAB') return;
       SFX.click();
-      document.getElementById('table-controls').innerHTML = `<span class="text-xs text-[#ffe270] font-black">已選擇 ${mult === 0 ? '不搶' : `搶 ${mult} 倍`}，等待其他玩家...</span>`;
-      submitBid(0, mult);
+      document.getElementById('table-controls').innerHTML = `<span class="text-xs text-[#E2C27D]">已選擇「${willGrab ? '搶莊' : '不搶'}」，等待其他貴賓...</span>`;
+      submitGrab(0, willGrab);
     }
 
-    function submitBid(seat, mult) {
+    function submitGrab(seat, willGrab) {
       const p = tableState.players[seat];
-      if (p.bid !== null) return;
-      p.bid = mult;
-      renderSeats({ showCards: true, revealMyFifth: false, revealAll: false });
-      if (tableState.players.every(x => x.bid !== null)) {
+      if (p.grab !== null) return;
+      p.grab = willGrab;
+      updateSeatBadges();
+      if (tableState.players.every(x => x.grab !== null)) {
         clearInterval(tableState.timer);
-        runBankerRoulette();
+        runLockBanker();
       }
     }
 
-    function runBankerRoulette() {
-      const maxBid = Math.max(...tableState.players.map(p => p.bid));
-      const cands = tableState.players.filter(p => p.bid === maxBid);
+    function runLockBanker() {
+      tableState.phase = 'LOCK_BANKER';
+      const grabbers = tableState.players.filter(p => p.grab === true);
+      const cands = grabbers.length > 0 ? grabbers : tableState.players;
       const chosen = cands[Math.floor(Math.random() * cands.length)];
 
       if (cands.length === 1) {
-        tableState.bankerIdx = chosen.seat;
-        tableState.bankerMult = Math.max(1, maxBid);
-        SFX.banker();
-        setTimeout(enterBetPhase, 350);
+        finalizeBankerAndDealFifth(chosen.seat);
         return;
       }
 
-      setBanner('同倍搶莊，隨機抽莊中...');
+      setBanner(grabbers.length > 0 ? '多人搶莊，系統抽莊中...' : '無人搶莊，隨機定莊中...');
       let ticks = 0;
       const rInt = setInterval(() => {
         const cur = cands[ticks % cands.length];
         SFX.select();
-        document.querySelectorAll('.seat-av-box').forEach(el => el.classList.remove('roulette-ring'));
+        document.querySelectorAll('.seat-av-box').forEach(el => el.classList.remove('roulette-highlight'));
         const av = document.getElementById(`av-box-${cur.seat}`);
-        if (av) av.classList.add('roulette-ring');
+        if (av) av.classList.add('roulette-highlight');
         ticks++;
         if (ticks >= 8) {
           clearInterval(rInt);
-          tableState.bankerIdx = chosen.seat;
-          tableState.bankerMult = Math.max(1, maxBid);
-          SFX.banker();
-          enterBetPhase();
+          document.querySelectorAll('.seat-av-box').forEach(el => el.classList.remove('roulette-highlight'));
+          finalizeBankerAndDealFifth(chosen.seat);
         }
-      }, 130);
+      }, 120);
     }
 
-    function enterBetPhase() {
-      tableState.phase = 'BET';
-      renderSeats({ showCards: true, revealMyFifth: false, revealAll: false });
+    // IMMEDIATELY deal 5th card after Banker is locked — NO betting multiplier step!
+    function finalizeBankerAndDealFifth(bankerSeat) {
+      tableState.bankerIdx = bankerSeat;
+      SFX.banker();
+      updateSeatBadges();
+      const bName = tableState.players[bankerSeat].name;
+      setBanner(`定莊完成：${bName} 坐莊，補發第 5 張牌`);
+      document.getElementById('table-controls').innerHTML = `<span class="text-xs text-[#E2C27D]">本局莊家：${bName}，正在補發第 5 張牌...</span>`;
 
-      if (tableState.bankerIdx === 0) {
-        setBanner('你成為莊家！等待閒家下注', 5);
-        document.getElementById('table-controls').innerHTML = `<span class="text-xs text-[#ffe270] font-black">本局由你坐莊 (${tableState.bankerMult}倍)，等待閒家下注...</span>`;
-      } else {
-        setBanner('請選擇下注倍數', 5);
-        document.getElementById('table-controls').innerHTML = `
-          <button onclick="playerBet(1)" class="btn-3d btn-gold px-6 py-2 rounded-xl text-sm">1 倍</button>
-          <button onclick="playerBet(2)" class="btn-3d btn-gold px-6 py-2 rounded-xl text-sm">2 倍</button>
-          <button onclick="playerBet(3)" class="btn-3d btn-orange px-6 py-2 rounded-xl text-sm">3 倍</button>
-          <button onclick="playerBet(5)" class="btn-3d btn-orange px-6 py-2 rounded-xl text-sm">5 倍</button>
-        `;
-      }
-
-      tableState.players.forEach(p => {
-        if (!p.isMe && p.seat !== tableState.bankerIdx) {
-          setTimeout(() => {
-            if (tableState.phase !== 'BET') return;
-            const opts = [1, 2, 3, 5];
-            submitBet(p.seat, opts[Math.floor(Math.random() * opts.length)]);
-          }, 400 + Math.random() * 1300);
-        }
-      });
-
-      runCountdown(5, () => {
-        if (tableState.phase === 'BET' && tableState.bankerIdx !== 0 && !tableState.players[0].hasBet) submitBet(0, 1);
-      });
-    }
-
-    function playerBet(mult) {
-      if (tableState.phase !== 'BET') return;
-      SFX.chip();
-      document.getElementById('table-controls').innerHTML = `<span class="text-xs text-[#a7f3d0] font-black">已下注 ${mult} 倍，發第 5 張牌...</span>`;
-      submitBet(0, mult);
-    }
-
-    function submitBet(seat, mult) {
-      const p = tableState.players[seat];
-      if (p.hasBet) return;
-      p.hasBet = true;
-      p.bet = mult;
-      SFX.chip();
-      renderSeats({ showCards: true, revealMyFifth: false, revealAll: false });
-      const nonBankers = tableState.players.filter(x => x.seat !== tableState.bankerIdx);
-      if (nonBankers.every(x => x.hasBet)) {
-        clearInterval(tableState.timer);
-        setTimeout(enterRevealPhase, 400);
-      }
+      scheduleAnim(() => {
+        dealCardsRoundRobin(4, 4, () => {
+          enterRevealPhase();
+        });
+      }, 320);
     }
 
     function enterRevealPhase() {
       tableState.phase = 'REVEAL';
       tableState.selectedIdx = [];
-      SFX.deal();
-      renderSeats({ showCards: true, revealMyFifth: true, revealAll: false });
-      setBanner('請點擊手牌算牛或亮牌', 10);
+      setBanner('請點擊手牌算牛或亮牌', 12);
       updateCalcBar();
 
+      // Enable click handlers on Seat 0 cards
+      for (let i = 0; i < 5; i++) {
+        const slot = document.getElementById(`card-slot-0-${i}`);
+        if (slot) slot.classList.add('cursor-pointer');
+      }
+
       document.getElementById('table-controls').innerHTML = `
-        <button onclick="autoHintNiu()" class="btn-3d btn-gold px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm">自動提示</button>
-        <button onclick="doShowdown()" class="btn-3d btn-emerald px-5 sm:px-6 py-2 rounded-xl text-xs sm:text-sm">有牛亮牌</button>
-        <button onclick="doShowdown()" class="btn-3d btn-sky px-5 sm:px-6 py-2 rounded-xl text-xs sm:text-sm">無牛亮牌</button>
+        <button onclick="autoHintNiu()" class="btn-lux btn-ivory-vip px-5 py-2 rounded-lg text-xs sm:text-sm">自動提示</button>
+        <button onclick="doShowdown()" class="btn-lux btn-gold-vip px-6 py-2 rounded-lg text-xs sm:text-sm">有牛亮牌</button>
+        <button onclick="doShowdown()" class="btn-lux btn-emerald-vip px-6 py-2 rounded-lg text-xs sm:text-sm">無牛亮牌</button>
       `;
 
-      runCountdown(10, () => {
+      runCountdown(12, () => {
         if (tableState.phase === 'REVEAL' && !tableState.myRevealed) doShowdown();
       });
     }
@@ -1743,8 +1946,17 @@
         if (tableState.selectedIdx.length >= 3) tableState.selectedIdx.shift();
         tableState.selectedIdx.push(idx);
       }
-      renderSeats({ showCards: true, revealMyFifth: true, revealAll: false });
+      syncSelectedCardVisuals();
       updateCalcBar();
+    }
+
+    function syncSelectedCardVisuals() {
+      for (let i = 0; i < 5; i++) {
+        const slot = document.getElementById(`card-slot-0-${i}`);
+        if (!slot) continue;
+        if (tableState.selectedIdx.includes(i)) slot.classList.add('card-selected');
+        else slot.classList.remove('card-selected');
+      }
     }
 
     function updateCalcBar() {
@@ -1758,10 +1970,10 @@
       const sum = sel.reduce((s, i) => s + cards[i].val, 0);
 
       if (sel.length === 3 && sum % 10 === 0) {
-        bar.className = 'px-4 py-1 rounded-full bg-[#198245] border-2 border-[#ffe270] text-xs font-black text-white shadow-lg whitespace-nowrap';
-        bar.textContent = `[${v0}] + [${v1}] + [${v2}] = ${sum} (湊十成功！)`;
+        bar.className = 'px-4 py-1 rounded-full bg-[#0E4B39] border border-[#E2C27D] text-xs font-bold text-[#FCFBF7] shadow-lg whitespace-nowrap';
+        bar.textContent = `[${v0}] + [${v1}] + [${v2}] = ${sum}  ·  湊十成功`;
       } else {
-        bar.className = 'px-4 py-1 rounded-full bg-[#faf5e8] border-2 border-[#d49b35] text-xs font-black text-[#4a2600] shadow-lg whitespace-nowrap';
+        bar.className = 'px-4 py-1 rounded-full bg-[#FCFBF7] border border-[#C5A059] text-xs font-bold text-[#1E1C1A] shadow-lg whitespace-nowrap';
         bar.textContent = `[${v0}] + [${v1}] + [${v2}] = ${sum}`;
       }
     }
@@ -1772,13 +1984,13 @@
       const ev = tableState.players[0].eval;
       if (ev.score > 0) {
         tableState.selectedIdx = [...ev.niuIdx];
-        renderSeats({ showCards: true, revealMyFifth: true, revealAll: false });
+        syncSelectedCardVisuals();
         updateCalcBar();
       } else {
         tableState.selectedIdx = [];
-        renderSeats({ showCards: true, revealMyFifth: true, revealAll: false });
+        syncSelectedCardVisuals();
         const bar = document.getElementById('niu-calc-bar');
-        bar.textContent = '系統提示：本局手牌無牛，請按「無牛亮牌」';
+        bar.textContent = '系統提示：本手無牛，請按「無牛亮牌」';
       }
     }
 
@@ -1787,10 +1999,70 @@
       tableState.myRevealed = true;
       clearInterval(tableState.timer);
       document.getElementById('niu-calc-bar').classList.add('hidden');
+      tableState.selectedIdx = [];
+      syncSelectedCardVisuals();
+
       if (tableState.players[0].eval.score >= 10) SFX.niu(); else SFX.click();
-      renderSeats({ showCards: true, revealMyFifth: true, revealAll: true });
-      document.getElementById('table-controls').innerHTML = `<span class="text-xs text-[#ffe270] font-black">全場 6 家開牌比大小...</span>`;
-      setTimeout(settleRound, 950);
+      document.getElementById('table-controls').innerHTML = `<span class="text-xs text-[#E2C27D]">全場攤牌比大小...</span>`;
+
+      // Smoothly flip all opponent cards with stagger & slide hands into 3+2 formation
+      tableState.players.forEach((p, idx) => {
+        scheduleAnim(() => {
+          // Flip AI cards face-up
+          if (!p.isMe) {
+            for (let c = 0; c < 5; c++) {
+              const slot = document.getElementById(`card-slot-${p.seat}-${c}`);
+              if (slot) {
+                const inner = slot.querySelector('.card-inner');
+                if (inner) inner.classList.remove('is-face-down');
+              }
+            }
+            SFX.flip();
+          }
+
+          // Smoothly reorder & group 3+2 if has Niu
+          applyShowdownGrouping(p);
+          showSeatRankBadge(p);
+        }, idx * 95);
+      });
+
+      scheduleAnim(settleRound, 820);
+    }
+
+    function applyShowdownGrouping(p) {
+      const container = document.getElementById(`hand-box-${p.seat}`);
+      if (!container) return;
+      if (p.eval.score > 0) {
+        const order = [...p.eval.niuIdx, ...p.eval.remIdx];
+        order.forEach((origIdx, newPos) => {
+          const slot = document.getElementById(`card-slot-${p.seat}-${origIdx}`);
+          if (slot) {
+            slot.style.order = newPos;
+            slot.classList.remove('card-5th-glow');
+            if (newPos >= 3) {
+              slot.style.transform = `translate3d(${p.isMe ? 12 : 7}px, 0, 0)`;
+            } else {
+              slot.style.transform = 'translate3d(0, 0, 0)';
+            }
+          }
+        });
+      }
+    }
+
+    function showSeatRankBadge(p) {
+      const container = document.getElementById(`hand-box-${p.seat}`);
+      if (!container || container.querySelector('.rank-stamp')) return;
+      const ev = p.eval;
+      const cls = ev.score >= 11 ? 'bg-[#7A1C24] text-[#FCFBF7] border-[#E2C27D]'
+        : ev.score === 10 ? 'bg-[#C5A059] text-[#24190A] border-[#FCFBF7]'
+        : ev.score >= 7 ? 'bg-[#0E4B39] text-[#E2C27D] border-[#C5A059]'
+        : ev.score >= 1 ? 'bg-[#2B1810] text-[#F6F3EC] border-[#C5A059]/70'
+        : 'bg-[#3F3A35] text-[#E7E2D8] border-[#9C9282]';
+
+      const badge = document.createElement('div');
+      badge.className = `rank-stamp absolute -bottom-2.5 left-1/2 z-30 px-2.5 py-0.5 rounded border text-[11px] font-bold shadow-lg whitespace-nowrap anim-stamp ${cls}`;
+      badge.textContent = `${ev.name}${ev.mult > 1 ? ` ×${ev.mult}` : ''}`;
+      container.appendChild(badge);
     }
 
     function settleRound() {
@@ -1799,13 +2071,23 @@
       const base = tableState.room.baseBet;
       let bankerDelta = 0;
 
+      // Exact Formula: Room Base Bet × Winner's Hand Multiplier (NO extra bet multiplier)
       tableState.players.forEach(p => {
         if (p.seat === banker.seat) return;
-        const win = compareEval(p.eval, banker.eval) > 0;
-        const winEval = win ? p.eval : banker.eval;
-        const amt = base * tableState.bankerMult * p.bet * winEval.mult;
-        if (win) { p.delta = +amt; p.roomScore += amt; bankerDelta -= amt; }
-        else { p.delta = -amt; p.roomScore -= amt; bankerDelta += amt; }
+        const playerWins = compareEval(p.eval, banker.eval) > 0;
+        const winEval = playerWins ? p.eval : banker.eval;
+        const amt = base * winEval.mult;
+        if (playerWins) {
+          p.delta = +amt;
+          p.roomScore += amt;
+          bankerDelta -= amt;
+          flyChipsBetweenSeats(banker.seat, p.seat, 4);
+        } else {
+          p.delta = -amt;
+          p.roomScore -= amt;
+          bankerDelta += amt;
+          flyChipsBetweenSeats(p.seat, banker.seat, 4);
+        }
       });
 
       banker.delta = bankerDelta;
@@ -1815,23 +2097,22 @@
       const c = getClub();
       c.myScore += myDelta;
       syncClubHeader();
+      updateSeatScoresAndDeltas();
 
-      renderSeats({ showCards: true, revealMyFifth: true, revealAll: true });
-
-      if (myDelta >= 0) { SFX.win(); setBanner(`本局贏得 +${myDelta} 積分`); }
+      if (myDelta >= 0) { SFX.win(); setBanner(`本局結算 +${myDelta} 積分`); }
       else { SFX.lose(); setBanner(`本局結算 ${myDelta} 積分`); }
 
       if (tableState.currentRound >= tableState.room.rounds) {
-        document.getElementById('table-controls').innerHTML = `<button onclick="showFinalSettlement()" class="btn-3d btn-gold px-8 py-2 rounded-xl text-sm">查看大贏家總結算</button>`;
+        document.getElementById('table-controls').innerHTML = `<button onclick="showFinalSettlement()" class="btn-lux btn-gold-vip px-8 py-2 rounded-lg text-sm">查看總結算</button>`;
       } else {
         document.getElementById('table-controls').innerHTML = `
-          <label class="flex items-center gap-1.5 text-xs font-bold text-white bg-[#174232] px-3 py-2 rounded-xl border border-[#5cb07c] cursor-pointer">
-            <input type="checkbox" onchange="toggleAutoNext(this.checked)" ${tableState.autoNext ? 'checked' : ''} class="chk-orange" />
+          <label class="flex items-center gap-1.5 text-xs text-[#F6F3EC] bg-[#2B1810] px-3 py-2 rounded-lg border border-[#C5A059]/50 cursor-pointer">
+            <input type="checkbox" onchange="toggleAutoNext(this.checked)" ${tableState.autoNext ? 'checked' : ''} class="lux-check" />
             <span>自動下一局</span>
           </label>
-          <button onclick="nextRound()" class="btn-3d btn-gold px-7 py-2 rounded-xl text-sm">下一局 (${tableState.currentRound + 1}/${tableState.room.rounds})</button>
+          <button onclick="nextRound()" class="btn-lux btn-gold-vip px-7 py-2 rounded-lg text-sm">下一局 (${tableState.currentRound + 1}/${tableState.room.rounds})</button>
         `;
-        if (tableState.autoNext) tableState.autoNextTimer = setTimeout(nextRound, 2500);
+        if (tableState.autoNext) tableState.autoNextTimer = setTimeout(nextRound, 2600);
       }
     }
 
@@ -1843,8 +2124,10 @@
 
     function nextRound() {
       clearTimers();
-      tableState.currentRound++;
-      prepareRound();
+      sweepTableCards(() => {
+        tableState.currentRound++;
+        prepareRound();
+      });
     }
 
     function triggerEarlySettlement() {
@@ -1882,12 +2165,12 @@
       document.getElementById('fs-grid').innerHTML = sorted.map(p => {
         const isBig = p.id === bigWinnerId;
         return `
-          <div class="bg-white rounded-xl p-3 border-2 ${isBig ? 'border-[#f5b423] shadow-md' : 'border-[#d8caa8]'} flex flex-col items-center text-center relative">
-            ${isBig ? '<span class="absolute -top-2.5 px-2.5 py-0.5 rounded-full bg-[#f5b423] text-[#4a2600] text-[10px] font-black shadow">大贏家</span>' : ''}
-            <div class="w-11 h-11 rounded-full overflow-hidden border-2 border-[#2e5945] mt-1">${AVATAR_SVGS[p.avatarIdx]}</div>
-            <div class="text-xs font-black text-[#2b2218] mt-1">${p.name}</div>
-            <div class="text-[10px] text-[#6b5b45] font-bold">ID: ${p.id}</div>
-            <div class="text-base font-black mt-1 ${p.roomScore >= 0 ? 'text-[#198245]' : 'text-[#e03838]'}">${p.roomScore >= 0 ? '+' : ''}${p.roomScore}</div>
+          <div class="bg-white rounded-xl p-3.5 border ${isBig ? 'border-[#C5A059] ring-1 ring-[#C5A059] shadow-md' : 'border-[#E7E2D8]'} flex flex-col items-center text-center relative">
+            ${isBig ? '<span class="absolute -top-2.5 px-2.5 py-0.5 rounded bg-[#C5A059] text-[#24190A] text-[10px] font-black shadow">大贏家</span>' : ''}
+            <div class="w-11 h-11 rounded-full overflow-hidden border-2 border-[#C5A059] mt-1">${AVATAR_SVGS[p.avatarIdx]}</div>
+            <div class="text-xs font-bold text-[#1E1C1A] mt-1.5">${p.name}</div>
+            <div class="text-[10px] text-[#7D756B]">ID: ${p.id}</div>
+            <div class="text-base font-black mt-1 ${p.roomScore >= 0 ? 'text-[#0E4B39]' : 'text-[#7A1C24]'}">${p.roomScore > 0 ? '+' : ''}${p.roomScore}</div>
           </div>
         `;
       }).join('');
@@ -1902,83 +2185,94 @@
 
     /**
      * ============================================================================
-     * 8. 6 座位與純白高對比撲克牌渲染
+     * 9. 6-SEAT DOM RENDERER (PERSISTENT SLOTS FOR ZERO-FLICKER 3D FLIPS)
      * ============================================================================
      */
-    function renderSeats({ showCards, revealMyFifth, revealAll }) {
+    function renderSeatsStructure(withCards) {
       tableState.players.forEach(p => {
         const el = document.getElementById(`seat-${p.seat}`);
-        const isBanker = tableState.bankerIdx === p.seat;
-
-        let bubble = '';
-        if (tableState.phase === 'BID' && p.bid !== null) {
-          bubble = `<div class="absolute -top-5 left-1/2 -translate-x-1/2 bg-[#f5b423] text-[#4a2600] text-[10px] font-black px-2 py-0.5 rounded-md shadow whitespace-nowrap">${p.bid === 0 ? '不搶' : `搶${p.bid}倍`}</div>`;
-        } else if ((tableState.phase === 'BET' || tableState.phase === 'REVEAL' || tableState.phase === 'SETTLE') && isBanker) {
-          bubble = `<div class="absolute -top-5 left-1/2 -translate-x-1/2 bg-[#f5b423] text-[#4a2600] text-[10px] font-black px-2 py-0.5 rounded-md shadow whitespace-nowrap">莊 ${tableState.bankerMult}倍</div>`;
-        } else if (p.hasBet && !isBanker) {
-          bubble = `<div class="absolute -top-5 left-1/2 -translate-x-1/2 bg-[#2496e8] text-white text-[10px] font-black px-2 py-0.5 rounded-md shadow whitespace-nowrap">下${p.bet}倍</div>`;
-        }
-
-        let deltaHtml = '';
-        if (p.delta !== null) {
-          deltaHtml = `<div class="absolute -top-8 left-1/2 -translate-x-1/2 z-40 font-black text-base ${p.delta >= 0 ? 'text-[#6ef09c]' : 'text-[#ff7070]'} drop-shadow-[0_2px_3px_rgba(0,0,0,0.9)] anim-score whitespace-nowrap">${p.delta >= 0 ? '+' : ''}${p.delta}</div>`;
-        }
-
         let cardsHtml = '';
-        if (showCards && p.cards.length === 5) {
-          const ordered = (revealAll && p.eval.score > 0) ? [...p.eval.niuIdx, ...p.eval.remIdx] : [0,1,2,3,4];
-          cardsHtml = ordered.map((origIdx, pos) => {
-            const c = p.cards[origIdx];
-            const faceUp = revealAll || (p.isMe && (origIdx < 4 || revealMyFifth));
-            const interactive = p.isMe && tableState.phase === 'REVEAL' && !tableState.myRevealed;
-            const picked = interactive && tableState.selectedIdx.includes(origIdx);
-            const splitGap = (revealAll && p.eval.score > 0 && pos === 3) ? (p.isMe ? 'ml-3' : 'ml-1.5') : '';
-            const sz = p.isMe ? 'w-12 h-[74px] sm:w-14 sm:h-[84px] rounded-xl text-sm' : 'w-8 h-[48px] rounded-md text-[10px]';
-
-            if (!faceUp) return `<div class="${sz} card-back-classic shrink-0 anim-deal"></div>`;
-
-            const lift = picked ? '-translate-y-3 ring-2 ring-[#f5b423] shadow-xl' : (interactive ? 'hover:-translate-y-1.5' : '');
-            return `
-              <div ${interactive ? `onclick="toggleCardPick(${origIdx})"` : ''} class="${sz} ${lift} ${splitGap} ${interactive ? 'cursor-pointer' : ''} bg-white border border-slate-300 shadow-md flex flex-col justify-between p-1 shrink-0 transition-transform">
-                <div class="leading-none font-black ${c.color} flex flex-col items-center w-fit">
-                  <span>${c.label}</span>
-                  <span class="${p.isMe ? 'text-[11px]' : 'text-[8px]'}">${c.suit}</span>
+        if (withCards && p.cards.length === 5) {
+          const sz = p.isMe ? 'w-12 h-[74px] sm:w-14 sm:h-[84px] rounded-lg text-sm' : 'w-8 h-[48px] rounded-[5px] text-[10px]';
+          cardsHtml = `
+            <div id="hand-box-${p.seat}" class="relative flex items-center ${p.isMe ? 'gap-1.5' : '-space-x-2'}">
+              ${p.cards.map((c, idx) => `
+                <div id="card-slot-${p.seat}-${idx}" ${p.isMe ? `onclick="toggleCardPick(${idx})"` : ''} class="card-slot is-dealt-hidden ${sz} shrink-0">
+                  <div class="card-inner is-face-down">
+                    <div class="card-face card-front flex flex-col justify-between p-1">
+                      <div class="leading-none font-black ${c.color} flex flex-col items-center w-fit">
+                        <span>${c.label}</span>
+                        <span class="${p.isMe ? 'text-[11px]' : 'text-[8px]'}">${c.suit}</span>
+                      </div>
+                      <div class="self-end leading-none ${c.color} ${p.isMe ? 'text-xl' : 'text-[10px]'}">${c.suit}</div>
+                    </div>
+                    <div class="card-face card-back lux-card-back"></div>
+                  </div>
                 </div>
-                <div class="self-end leading-none ${c.color} ${p.isMe ? 'text-xl' : 'text-[10px]'}">${c.suit}</div>
-              </div>
-            `;
-          }).join('');
-        }
-
-        let rankBadge = '';
-        if (revealAll && p.eval) {
-          const ev = p.eval;
-          const cls = ev.score >= 11 ? 'bg-[#e03838] text-white border-[#ffe270]'
-            : ev.score === 10 ? 'bg-[#f5b423] text-[#4a2600] border-white'
-            : ev.score >= 7 ? 'bg-[#198245] text-white border-[#a7f3d0]'
-            : ev.score >= 1 ? 'bg-[#2496e8] text-white border-[#bae6fd]'
-            : 'bg-[#64748b] text-white border-slate-300';
-          rankBadge = `<div class="absolute -bottom-2 left-1/2 -translate-x-1/2 z-30 px-2.5 py-0.5 rounded-lg border-2 text-[11px] font-black shadow-lg whitespace-nowrap anim-stamp ${cls}">${ev.name}${ev.mult > 1 ? ` x${ev.mult}` : ''}</div>`;
+              `).join('')}
+            </div>
+          `;
         }
 
         el.innerHTML = `
-          <div id="av-box-${p.seat}" class="seat-av-box relative flex items-center gap-2 bg-[#faf5e8] px-2.5 py-1.5 rounded-2xl border-2 ${isBanker ? 'border-[#f5b423] banker-ring' : 'border-[#2e5945]'} shadow-lg shrink-0">
-            ${bubble}${deltaHtml}
-            <div class="relative w-8 h-8 sm:w-9 sm:h-9 rounded-full overflow-hidden border-2 border-[#2e5945] shrink-0">
+          <div id="av-box-${p.seat}" class="seat-av-box relative flex items-center gap-2 bg-[#FCFBF7] px-2.5 py-1.5 rounded-xl border border-[#C5A059] shadow-lg shrink-0">
+            <div id="bubble-${p.seat}"></div>
+            <div id="delta-${p.seat}"></div>
+            <div class="relative w-8 h-8 sm:w-9 sm:h-9 rounded-full overflow-hidden border border-[#C5A059] shrink-0">
               ${AVATAR_SVGS[p.avatarIdx]}
-              ${isBanker ? '<span class="absolute -top-0.5 -left-0.5 w-4 h-4 rounded-full bg-[#f5b423] text-[#4a2600] font-black text-[9px] flex items-center justify-center border border-white">莊</span>' : ''}
+              <span id="banker-dot-${p.seat}" class="hidden absolute -top-0.5 -left-0.5 w-4 h-4 rounded-full bg-[#C5A059] text-[#24190A] font-black text-[9px] flex items-center justify-center border border-[#FCFBF7]">莊</span>
             </div>
             <div class="leading-tight">
-              <div class="text-[11px] font-black text-[#2b2218] whitespace-nowrap">${p.name}</div>
-              <div class="text-[11px] font-black ${p.roomScore >= 0 ? 'text-[#198245]' : 'text-[#e03838]'}">${p.roomScore >= 0 ? '+' : ''}${p.roomScore}</div>
+              <div class="text-[11px] font-bold text-[#1E1C1A] whitespace-nowrap">${p.name}</div>
+              <div id="score-${p.seat}" class="text-[11px] font-black ${p.roomScore >= 0 ? 'text-[#0E4B39]' : 'text-[#7A1C24]'}">${p.roomScore > 0 ? '+' : ''}${p.roomScore}</div>
             </div>
           </div>
-          ${showCards ? `<div class="relative flex items-center ${p.isMe ? 'gap-1' : '-space-x-2.5'}">${cardsHtml}${rankBadge}</div>` : ''}
+          ${cardsHtml}
         `;
       });
     }
 
-    // 初始化所有手繪 SVG
+    function updateSeatBadges() {
+      tableState.players.forEach(p => {
+        const isBanker = tableState.bankerIdx === p.seat;
+        const avBox = document.getElementById(`av-box-${p.seat}`);
+        const dot = document.getElementById(`banker-dot-${p.seat}`);
+        const bub = document.getElementById(`bubble-${p.seat}`);
+        if (!avBox || !dot || !bub) return;
+
+        if (isBanker) {
+          avBox.classList.add('banker-active-ring');
+          dot.classList.remove('hidden');
+        } else {
+          avBox.classList.remove('banker-active-ring');
+          dot.classList.add('hidden');
+        }
+
+        if (tableState.phase === 'GRAB' && p.grab !== null) {
+          bub.innerHTML = `<div class="absolute -top-5 left-1/2 -translate-x-1/2 px-2 py-0.5 rounded text-[10px] font-bold shadow whitespace-nowrap ${p.grab ? 'bg-[#C5A059] text-[#24190A]' : 'bg-[#3F3A35] text-[#E7E2D8]'}">${p.grab ? '搶莊' : '不搶'}</div>`;
+        } else if (isBanker) {
+          bub.innerHTML = `<div class="absolute -top-5 left-1/2 -translate-x-1/2 bg-[#C5A059] text-[#24190A] text-[10px] font-black px-2 py-0.5 rounded shadow whitespace-nowrap">莊家</div>`;
+        } else {
+          bub.innerHTML = '';
+        }
+      });
+    }
+
+    function updateSeatScoresAndDeltas() {
+      tableState.players.forEach(p => {
+        const sEl = document.getElementById(`score-${p.seat}`);
+        if (sEl) {
+          sEl.textContent = (p.roomScore > 0 ? '+' : '') + p.roomScore;
+          sEl.className = `text-[11px] font-black ${p.roomScore >= 0 ? 'text-[#0E4B39]' : 'text-[#7A1C24]'}`;
+        }
+        const dEl = document.getElementById(`delta-${p.seat}`);
+        if (dEl && p.delta !== null) {
+          dEl.innerHTML = `<div class="absolute -top-7 left-1/2 z-40 font-black text-base ${p.delta >= 0 ? 'text-[#E2C27D]' : 'text-[#FF8A8A]'} drop-shadow-[0_2px_4px_rgba(0,0,0,0.9)] anim-delta whitespace-nowrap">${p.delta > 0 ? '+' : ''}${p.delta}</div>`;
+        }
+      });
+    }
+
+    // Initialize SVGs
     hydrateSvgs();
   </script>
 </body>
